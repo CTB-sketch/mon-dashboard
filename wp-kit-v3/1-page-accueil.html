@@ -1,0 +1,794 @@
+<!-- ============================================================
+  COACH TON BAC · Page d'accueil v3 · à coller dans UN widget HTML Elementor
+  Images : /wp-content/uploads/2026/12/ (bruno.jpg, visio-eleve.jpg, copie-corrigee.jpg, logo-badge.png)
+  Si tu les envoies un autre mois, remplace « 2026/12 » partout (6 endroits).
+  Formulaire : widget Shortcode [fluentform id="X"] avec la classe CSS « ctb-slot-form » (voir GUIDE.md)
+  Langue : widget Shortcode [language-switcher] avec la classe CSS « ctb-slot-lang »
+  ============================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Mise en page Elementor : conteneur pleine largeur, sans marge ===== */
+.e-con:has(.ctb),.e-con-inner:has(.ctb),.elementor-section:has(.ctb),.elementor-container:has(.ctb){padding:0!important;max-width:none!important;--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px;--content-width:100%;--gap:0px}
+.elementor-widget-html:has(.ctb),.ctb-slot-form,.ctb-slot-lang{margin:0!important}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body:has(.ctb){margin:0}
+.elementor-editor-active .ctb .rv{opacity:1!important;transform:none!important}
+
+/* ===== Charte : couleurs relevées sur le logo Coach Ton Bac ===== */
+.ctb{
+  --bleu:#1D5468;--bleu-fonce:#123847;--bleu-nuit:#0D2A36;--bleu-clair:#5E8299;
+  --orange:#E66F13;--orange-texte:#B4520A;--fond:#F3F7F9;--fond-orange:#FDF2E8;
+  --blanc:#FFFFFF;--encre:#16303B;--texte:#4A5A63;--trait:#DCE6EB;
+  --titre:"Lora",Georgia,serif;--corps:"Montserrat",system-ui,sans-serif;--max:1200px;
+  --coche:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");
+  --fleche:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E");
+  font-family:var(--corps);font-size:16px;line-height:1.7;color:var(--texte);background:var(--blanc);margin:0
+}
+.ctb *,.ctb *::before,.ctb *::after{box-sizing:border-box}
+.ctb h1,.ctb h2,.ctb h3{font-family:var(--titre);font-weight:600;color:var(--encre);margin:0;line-height:1.2;text-transform:none;letter-spacing:normal}
+.ctb h1,.ctb h2{text-wrap:balance}
+.ctb p{margin:0}
+.ctb ul{margin:0}
+.ctb img{max-width:100%;display:block;height:auto}
+.ctb a{color:var(--bleu)}
+.ctb .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.ctb .section{padding:104px 0}
+.ctb .fond{background:var(--fond)}
+.ctb .centre{text-align:center}
+.ctb .accent{color:var(--orange)}
+.ctb .pastille{display:inline-block;background:rgba(29,84,104,.1);color:var(--bleu);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:7px 16px;border-radius:100px}
+.ctb .titre{font-size:clamp(30px,3.6vw,40px);margin-top:18px}
+.ctb .sous{max-width:640px;margin:16px auto 0;font-size:15.5px}
+.ctb .fl{display:inline-block;flex:none;width:16px;height:16px;background:currentColor;-webkit-mask:var(--fleche) center/contain no-repeat;mask:var(--fleche) center/contain no-repeat;transition:transform .2s}
+
+/* Boutons */
+.ctb .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:16px 24px;border-radius:18px;font-family:var(--corps);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;line-height:1.2;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.ctb .btn:hover .fl{transform:translateX(3px)}
+.ctb .btn-bleu{background:var(--bleu);color:var(--blanc)}
+.ctb .btn-bleu:hover{background:var(--bleu-fonce);color:var(--blanc);transform:translateY(-2px);box-shadow:0 12px 26px rgba(29,84,104,.36)}
+.ctb .btn-orange{background:var(--orange);color:var(--bleu-nuit)}
+.ctb .btn-orange:hover{background:#F08A3A;color:var(--bleu-nuit);transform:translateY(-2px);box-shadow:0 12px 26px rgba(230,111,19,.4)}
+.ctb .btn-ligne{background:transparent;color:var(--bleu);border:1.5px solid var(--bleu);width:100%}
+.ctb .btn-ligne:hover{background:var(--bleu);color:var(--blanc)}
+.ctb .lien{font-weight:600;font-size:15px;color:var(--encre);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--orange)}
+.ctb .lien:hover{color:var(--bleu)}
+
+/* Barre de progression de lecture */
+.ctb .progression{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:left;z-index:60}
+
+/* ===== En-tête flottant en pilule (fixe : Elementor gratuit n'a pas de « sticky ») ===== */
+.ctb .entete{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 24px 0;pointer-events:none}
+.admin-bar .ctb .entete,.admin-bar .ctb .progression{top:32px}
+@media(max-width:782px){.admin-bar .ctb .entete,.admin-bar .ctb .progression{top:46px}}
+.ctb .nav{pointer-events:auto;position:relative;max-width:var(--max);margin:0 auto;background:var(--blanc);border-radius:40px;box-shadow:0 8px 30px rgba(13,42,54,.10);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 8px 6px 18px;min-height:64px}
+.ctb .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.ctb .logo img{height:52px;width:52px;transition:transform .4s}
+.ctb .logo:hover img{transform:rotate(-8deg)}
+.ctb .logo-nom{display:flex;flex-direction:column;line-height:1.1}
+.ctb .logo-nom b{font-family:var(--titre);font-size:19px;color:var(--encre)}
+.ctb .logo-nom small{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-texte)}
+.ctb .menu{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.ctb .menu a{display:block;padding:9px 16px;border-radius:22px;text-decoration:none;color:var(--encre);font-size:14px;font-weight:500;transition:background .2s,color .2s}
+.ctb .menu a:hover{background:var(--fond);color:var(--bleu)}
+.ctb .menu a[aria-current="page"]{background:rgba(29,84,104,.1);color:var(--bleu);font-weight:600;position:relative}
+.ctb .menu a[aria-current="page"]::after{content:"";position:absolute;left:50%;bottom:3px;width:5px;height:5px;border-radius:50%;background:var(--orange);transform:translateX(-50%)}
+.ctb .menu a,.ctb .logo-nom b,.ctb .nav-cta{white-space:nowrap}
+.ctb .nav-cta{padding:13px 20px;border-radius:30px;font-size:12.5px}
+.ctb .burger{display:none;width:44px;height:44px;border:0;border-radius:22px;background:var(--fond);color:var(--bleu);cursor:pointer;align-items:center;justify-content:center;padding:0}
+
+/* ===== Hero ===== */
+.ctb .hero{background:var(--fond);padding:150px 0 72px;overflow:hidden}
+.ctb .hero-grille{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.ctb .hero h1{font-size:clamp(38px,4.6vw,52px);margin-top:22px;letter-spacing:-.01em}
+.ctb .hero .intro{margin-top:22px;max-width:540px;font-size:15.5px}
+.ctb .hero-ctas{display:flex;flex-direction:column;align-items:flex-start;gap:18px;margin-top:34px}
+.ctb .hero-preuve{margin-top:34px;font-size:13.5px;max-width:460px;display:flex;gap:10px;align-items:flex-start}
+.ctb .hero-preuve svg{flex:none;margin-top:3px}
+.ctb .hero-visuel{position:relative;display:flex;justify-content:center}
+.ctb .rond{width:min(440px,100%);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 24px 60px rgba(13,42,54,.16)}
+.ctb .rond img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.ctb .halo{position:absolute;inset:-18px;border-radius:50%;border:1.5px solid rgba(230,111,19,.45);border-right-color:transparent;border-bottom-color:transparent;transform:rotate(-20deg);pointer-events:none}
+.ctb .bulle{position:absolute;background:var(--blanc);border-radius:16px;box-shadow:0 12px 32px rgba(13,42,54,.14);padding:14px 18px;display:flex;align-items:center;gap:12px;line-height:1.4}
+.ctb .bulle-1{left:0;bottom:44px}
+.ctb .bulle-2{right:6px;top:28px;flex-direction:column;align-items:flex-start;gap:0}
+.ctb .bulle .ico-rond{width:38px;height:38px;border-radius:50%;background:var(--fond-orange);display:flex;align-items:center;justify-content:center;flex:none}
+.ctb .bulle b{display:block;color:var(--encre);font-size:14px}
+.ctb .bulle span{font-size:12px}
+.ctb .bulle-2 b{font-family:var(--titre);font-size:28px;color:var(--bleu);line-height:1.1}
+
+/* ===== Cartes ===== */
+.ctb .grille-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.ctb .grille-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ctb .carte{background:var(--fond);border-radius:20px;padding:36px 28px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;transition:transform .25s,box-shadow .25s}
+.ctb .carte:hover,.ctb .douleur:hover,.ctb .avis:hover,.ctb .cas:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(13,42,54,.08)}
+.ctb .carte h3{font-size:19px}
+.ctb .carte p{font-size:14px}
+.ctb .ico{width:52px;height:52px;border-radius:50%;background:var(--blanc);display:flex;align-items:center;justify-content:center;flex:none}
+.ctb .douleurs{margin-top:56px}
+.ctb .douleur{background:var(--fond);border-radius:20px;padding:30px 24px;display:flex;flex-direction:column;gap:12px;text-align:left;transition:transform .25s,box-shadow .25s}
+.ctb .douleur h3{font-size:19px}
+.ctb .douleur p{font-size:14px}
+.ctb .chute{margin-top:48px;font-family:var(--titre);font-size:clamp(20px,2.2vw,24px);color:var(--encre)}
+.ctb .chute strong{color:var(--orange)}
+
+/* Listes à coches */
+.ctb .coches{list-style:none;margin:0;padding:16px 0 4px;border-top:1px solid var(--trait);display:flex;flex-direction:column;gap:8px;font-size:14px}
+.ctb .coches li{display:flex;gap:10px;align-items:flex-start}
+.ctb .coches li::before{content:"";flex:none;width:14px;height:14px;margin-top:5px;background:var(--orange);-webkit-mask:var(--coche) center/contain no-repeat;mask:var(--coche) center/contain no-repeat}
+.ctb .coches.sans-trait{border-top:0;padding-top:0}
+
+/* ===== Étapes ===== */
+.ctb .etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:60px;position:relative}
+.ctb .etapes::before{content:"";position:absolute;top:28px;left:16%;right:16%;border-top:1.5px dashed var(--trait)}
+.ctb .etape{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;position:relative}
+.ctb .etape .num{width:56px;height:56px;border-radius:50%;background:var(--blanc);border:1.5px solid var(--bleu);color:var(--bleu);font-family:var(--titre);font-size:22px;display:flex;align-items:center;justify-content:center}
+.ctb .etape:nth-child(2) .num{border-color:var(--orange);color:var(--orange-texte)}
+.ctb .etape h3{font-size:19px}
+.ctb .etape p{font-size:14px;max-width:300px}
+.ctb .etape .meta{font-size:12.5px;color:var(--bleu-clair)}
+
+/* ===== À propos ===== */
+.ctb .apropos{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.ctb .forme{position:relative;max-width:440px;justify-self:center;width:100%}
+.ctb .forme .carre{position:absolute;right:-14px;bottom:-14px;width:44%;height:40%;background:var(--fond-orange);border-radius:12px}
+.ctb .forme .trait-forme{position:absolute;inset:-14px;border:1.5px solid rgba(230,111,19,.55);border-radius:58% 42% 48% 52% / 46% 52% 48% 54%}
+.ctb .forme .photo{position:relative;aspect-ratio:4/5;border-radius:58% 42% 48% 52% / 46% 52% 48% 54%;overflow:hidden;background:var(--trait)}
+.ctb .forme .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.ctb .apropos .texte{display:flex;flex-direction:column;gap:18px}
+.ctb .apropos .texte p{font-size:15px}
+.ctb .citation-bruno{font-family:var(--titre);font-style:italic;font-size:24px;color:var(--bleu)}
+
+/* ===== Méthode en action ===== */
+.ctb .methode-action{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;margin-top:72px;text-align:left}
+.ctb .cadre-copie{margin:0;background:#fff;padding:12px 12px 48px;box-shadow:0 18px 40px rgba(13,42,54,.16);transform:rotate(-1.5deg);position:relative;max-width:400px;justify-self:center;transition:transform .3s}
+.ctb .cadre-copie:hover{transform:rotate(0)}
+.ctb .cadre-copie img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+.ctb .cadre-copie figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--titre);font-style:italic;font-size:17px;color:var(--orange-texte)}
+.ctb .methode-texte{display:flex;flex-direction:column;gap:16px}
+.ctb .methode-texte h3{font-size:clamp(24px,2.6vw,32px)}
+.ctb .methode-texte p{font-size:15px}
+
+/* ===== Bande citation ===== */
+.ctb .bande-citation{background:var(--bleu-nuit);padding:88px 0;position:relative;overflow:hidden}
+.ctb .bande-citation::before{content:"";position:absolute;left:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:2px solid rgba(230,111,19,.35)}
+.ctb .bande-citation::after{content:"";position:absolute;right:-80px;bottom:-140px;width:320px;height:320px;border-radius:50%;border:2px solid rgba(94,130,153,.4)}
+.ctb .grande-citation{font-family:var(--titre);font-style:italic;font-size:clamp(30px,4vw,48px);color:var(--blanc);line-height:1.2;position:relative}
+
+/* ===== Résultats ===== */
+.ctb .note-ex{margin-top:12px;font-size:12.5px;color:var(--orange-texte)}
+.ctb .ex{font-style:normal;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--orange-texte);background:var(--fond-orange);padding:1px 6px;border-radius:100px;margin-left:4px}
+.ctb .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.ctb .stat{background:var(--blanc);border-radius:20px;padding:28px 20px;display:flex;flex-direction:column;gap:6px}
+.ctb .stat b{font-family:var(--titre);font-size:44px;color:var(--bleu);line-height:1}
+.ctb .stat span{font-size:14px}
+.ctb .avis{background:var(--blanc);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;text-align:left;transition:transform .25s,box-shadow .25s}
+.ctb .etoiles{color:var(--orange);letter-spacing:3px;font-size:15px}
+.ctb .avis .citation{font-size:14px}
+.ctb .avis .auteur{font-family:var(--titre);font-weight:600;color:var(--encre);padding-top:12px;border-top:1px solid var(--trait);margin-top:auto}
+.ctb .titre-cas{font-size:clamp(24px,2.6vw,30px);margin-top:72px}
+.ctb .cas-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:28px;text-align:left}
+.ctb .cas{background:var(--blanc);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s}
+.ctb .cas-haut{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ctb .cas-nom{font-family:var(--titre);font-weight:600;color:var(--encre);font-size:17px}
+.ctb .cas-tag{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--bleu);background:rgba(29,84,104,.1);padding:4px 9px;border-radius:100px;white-space:nowrap}
+.ctb .cas-notes{display:flex;align-items:center;justify-content:space-around;gap:10px;background:var(--fond);border-radius:14px;padding:12px 14px}
+.ctb .cas-notes .fl{width:22px;height:22px;color:var(--orange)}
+.ctb .cas-notes span{display:flex;flex-direction:column}
+.ctb .cas-notes small{font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.ctb .cas-notes b{font-family:var(--titre);font-size:22px;color:var(--bleu-clair)}
+.ctb .cas-notes b.final{color:var(--orange-texte)}
+.ctb .cas p{font-size:13px;line-height:1.55}
+
+/* ===== Formules ===== */
+.ctb .prix{font-family:var(--titre);font-size:34px;font-weight:600;color:var(--bleu);line-height:1.1}
+.ctb .prix small{font-family:var(--corps);font-size:13px;font-weight:500;color:var(--texte)}
+.ctb .prix-bis{font-family:var(--titre);font-size:24px;font-weight:600;color:var(--orange-texte);line-height:1.1}
+.ctb .prix-bis small{font-family:var(--corps);font-size:13px;font-weight:500;color:var(--texte)}
+.ctb .offres{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;max-width:940px;margin:56px auto 0;align-items:stretch;text-align:left}
+.ctb .offre{background:var(--blanc);border:1px solid var(--trait);border-radius:24px;padding:34px 30px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,box-shadow .25s;position:relative}
+.ctb .offre:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,42,54,.10)}
+.ctb .offre h3{font-size:23px}
+.ctb .offre .accroche{font-size:14.5px}
+.ctb .offre .btn{margin-top:auto;width:100%}
+.ctb .offre:not(.vedette) .coches li::before{background:var(--bleu)}
+.ctb .offre.vedette{background:var(--bleu-nuit);border-color:var(--bleu-nuit);color:#C6D6DD;box-shadow:0 24px 50px rgba(13,42,54,.25);transform:scale(1.03)}
+.ctb .offre.vedette:hover{transform:scale(1.03) translateY(-4px)}
+.ctb .offre.vedette h3,.ctb .offre.vedette .prix,.ctb .offre.vedette .coches strong{color:var(--blanc)}
+.ctb .offre.vedette .coches{border-top-color:rgba(255,255,255,.14)}
+.ctb .badge-vedette{position:absolute;top:-14px;left:30px;background:var(--orange);color:var(--bleu-nuit);font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:100px;line-height:1.4}
+.ctb .rythme{border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);padding:12px 0}
+.ctb .rythme .duree{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-top:4px}
+.ctb .garantie-bloc{max-width:940px;margin:32px auto 0;background:var(--blanc);border:1.5px solid rgba(230,111,19,.4);border-radius:20px;padding:26px 30px;display:flex;gap:20px;align-items:flex-start;text-align:left}
+.ctb .ico-garantie{width:52px;height:52px;border-radius:50%;background:var(--fond-orange);display:flex;align-items:center;justify-content:center;flex:none}
+.ctb .garantie-bloc h3{font-size:20px;margin-bottom:8px}
+.ctb .garantie-bloc p{font-size:14px;margin-top:6px}
+
+/* ===== FAQ ===== */
+.ctb .faq{max-width:820px;margin:48px auto 0;display:flex;flex-direction:column;gap:12px;text-align:left}
+.ctb .faq details{background:var(--fond);border-radius:16px;padding:0 24px;transition:background .2s}
+.ctb .faq details[open]{background:var(--fond-orange)}
+.ctb .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:600;color:var(--encre);font-size:15.5px}
+.ctb .faq summary::-webkit-details-marker{display:none}
+.ctb .faq .plus{position:relative;width:28px;height:28px;border-radius:50%;background:var(--blanc);flex:none;transition:transform .3s}
+.ctb .faq .plus::before,.ctb .faq .plus::after{content:"";position:absolute;left:50%;top:50%;background:var(--bleu);border-radius:2px;transform:translate(-50%,-50%)}
+.ctb .faq .plus::before{width:12px;height:3px}.ctb .faq .plus::after{width:3px;height:12px}
+.ctb .faq details[open] .plus{transform:rotate(45deg)}
+.ctb .faq details p{padding:0 0 22px;font-size:14.5px}
+
+/* ===== Pied de page ===== */
+.ctb .pied{background:var(--bleu-nuit);color:#C6D6DD;font-size:14.5px;padding:72px 0 28px}
+.ctb .pied-grille{display:grid;grid-template-columns:1.4fr .8fr 1.2fr 1.3fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.12)}
+.ctb .pied .marque{font-family:var(--titre);font-size:26px;font-weight:600;color:var(--blanc);display:flex;align-items:center;gap:12px}
+.ctb .pied .surtitre{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:14px;font-weight:600}
+.ctb .pied ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ctb .pied a:not(.btn){color:#C6D6DD;text-decoration:none}
+.ctb .pied a:not(.btn):hover{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+.ctb .reseaux{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.ctb .reseaux a{border:1px solid rgba(255,255,255,.25);border-radius:100px;padding:6px 14px;font-size:13px}
+.ctb .reseaux a:hover{border-color:var(--orange);text-decoration:none!important}
+.ctb .bas{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:24px;padding-right:84px;font-size:12.5px}
+.ctb #slot-langue{margin-left:auto}
+.ctb #slot-langue a{font-weight:700;letter-spacing:.06em}
+
+/* Bouton flottant */
+.ctb .fab{position:fixed;right:22px;bottom:22px;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--bleu);color:var(--blanc);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(13,42,54,.3);transition:transform .2s}
+.ctb .fab:hover{transform:scale(1.06);color:var(--blanc)}
+.ctb .fab::after{content:"";position:absolute;top:6px;right:6px;width:10px;height:10px;border-radius:50%;background:var(--orange);border:2px solid var(--bleu)}
+.ctb .fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--bleu);animation:ctbPulse 2.4s ease-out infinite;z-index:-1}
+@keyframes ctbPulse{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(1.6);opacity:0}}
+
+/* Apparition au défilement */
+.ctb .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease-out,transform .7s ease-out}
+.ctb .rv.vu{opacity:1;transform:none}
+.ctb .d1{transition-delay:.1s}.ctb .d2{transition-delay:.2s}.ctb .d3{transition-delay:.3s}
+
+/* ===== Formulaire de demande ===== */
+.ctb .fd-voile{position:fixed;inset:0;background:rgba(13,42,54,.62);backdrop-filter:blur(3px);z-index:100000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.ctb .fd-voile.ouvert{opacity:1;visibility:visible}
+.ctb .fd{background:#fff;border-radius:22px;width:min(1040px,100%);max-height:calc(100vh - 40px);display:grid;grid-template-columns:5fr 7fr;overflow:hidden;box-shadow:0 30px 80px rgba(13,42,54,.35);transform:translateY(16px) scale(.98);transition:transform .35s}
+.ctb .fd-voile.ouvert .fd{transform:none}
+.ctb .fd-cote{background:linear-gradient(180deg,rgba(29,84,104,.78) 0%,rgba(13,42,54,.97) 62%),url(/wp-content/uploads/2026/12/bruno.jpg) center 20%/cover;color:#D7E3E8;padding:36px 34px;display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden}
+.ctb .fd-cote::after{content:"";position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:2px solid rgba(230,111,19,.35)}
+.ctb .fd-marque{display:flex;align-items:center;gap:12px;font-family:var(--titre);font-size:21px;color:#fff}
+.ctb .fd-marque img{width:54px;height:54px}
+.ctb .fd-cote ul{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+.ctb .fd-cote li{display:flex;gap:12px;font-size:14.5px;line-height:1.5}
+.ctb .fd-cote li svg{flex:none;margin-top:2px}
+.ctb .fd-cote li b{color:#fff;font-weight:600}
+.ctb .fd-tel{border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;flex-direction:column;gap:4px;font-size:13px}
+.ctb .fd-tel a{color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.ctb .fd-main{display:flex;flex-direction:column;min-height:0}
+.ctb .fd-haut{display:flex;align-items:center;gap:14px;padding:22px 26px 18px;border-bottom:1px solid var(--trait)}
+.ctb .fd-rond{flex:none;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--trait);background:#fff;display:grid;place-items:center;cursor:pointer;color:var(--bleu);padding:0}
+.ctb .fd-rond:hover{border-color:var(--bleu);background:#fff}
+.ctb .fd-rond[hidden],.ctb [hidden]{display:none!important}
+.ctb .fd-etat{flex:1}
+.ctb .fd-etat p{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bleu)}
+.ctb .fd-etat p span{color:var(--bleu-clair);font-weight:600}
+.ctb .fd-barres{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ctb .fd-barres i{height:5px;border-radius:5px;background:var(--trait);overflow:hidden;position:relative}
+.ctb .fd-barres i::after{content:"";position:absolute;inset:0;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.ctb .fd-barres i.on::after{transform:none}
+.ctb .fd-corps{padding:26px 30px 30px;overflow-y:auto}
+.ctb .fd-etape{animation:fdIn .35s}
+@keyframes fdIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.ctb .fd-q{font-family:var(--titre);font-size:26px;line-height:1.2;color:var(--encre);margin:0 0 22px;padding-left:16px;border-left:4px solid var(--orange)}
+.ctb .fd-label{display:block;font-weight:600;color:var(--encre);font-size:14.5px;margin:20px 0 10px}
+.ctb .fd-label small{font-weight:500;color:var(--bleu-clair);margin-left:6px}
+.ctb .fd-cartes{display:flex;flex-direction:column;gap:12px}
+.ctb .fd-choix{display:grid;gap:10px}
+.ctb .fd-choix.c2{grid-template-columns:1fr 1fr}.ctb .fd-choix.c3{grid-template-columns:repeat(3,1fr)}
+.ctb .fd-opt{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;min-height:54px;padding:12px 14px;border:1.5px solid var(--trait);border-radius:14px;background:#fff;font:500 14px/1.35 var(--corps);color:var(--encre);cursor:pointer;text-transform:none;letter-spacing:normal;transition:border-color .2s,background .2s,box-shadow .2s}
+.ctb .fd-opt:hover{border-color:var(--bleu-clair);background:#fff;color:var(--encre)}
+.ctb .fd-opt[aria-pressed="true"]{border-color:var(--bleu);background:#EAF1F4;color:var(--bleu);font-weight:600;box-shadow:0 0 0 3px rgba(29,84,104,.12)}
+.ctb .fd-opt svg{flex:none}
+.ctb .fd-carte{justify-content:space-between;text-align:left;padding:18px 22px;min-height:84px}
+.ctb .fd-carte b{display:block;font-family:var(--titre);font-size:19px;font-weight:600}
+.ctb .fd-carte span{display:block;font-size:13.5px;color:var(--texte);margin-top:3px;font-weight:400}
+.ctb .fd-carte .fd-coche{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--trait);display:grid;place-items:center;flex:none;color:transparent;margin:0}
+.ctb .fd-carte[aria-pressed="true"] .fd-coche{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.ctb .fd-opt:focus-visible,.ctb .fd-rond:focus-visible{outline:none;border-color:var(--bleu);box-shadow:0 0 0 3px rgba(29,84,104,.15)}
+.ctb .fd-recap{display:inline-flex;align-items:center;gap:8px;background:#EAF1F4;color:var(--bleu);font-weight:600;font-size:13.5px;border-radius:100px;padding:8px 16px;margin-bottom:10px}
+.ctb .fd-actions{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.ctb .fd-actions .btn{width:100%;justify-content:center}
+.ctb .fd-lien{font-weight:600;font-size:14px;color:var(--bleu);text-decoration:none}
+.ctb .fd-lien:hover{color:var(--orange-texte)}
+.ctb .fd-err{color:#C0392B;font-size:13px;font-weight:600;margin:10px 0 0;min-height:1em}
+.ctb .fd-ci{display:flex;gap:10px;align-items:flex-start;background:var(--fond-orange);border:1px solid rgba(230,111,19,.3);color:var(--encre);border-radius:12px;padding:12px 14px;font-size:13.5px;margin-top:14px}
+.ctb .fd-ci b{color:var(--orange-texte)}
+.ctb .fd-merci{text-align:center;padding:20px 0}
+.ctb .fd-merci .fd-ok{width:72px;height:72px;border-radius:50%;background:var(--fond-orange);display:grid;place-items:center;margin:0 auto 18px}
+.ctb .fd-merci h3{font-size:26px;margin:0 0 10px}
+.ctb .fd-merci p{margin:0 auto 10px;max-width:440px}
+.ctb .fd-merci .btn{margin-top:14px}
+.ctb .fd-absent{background:#FDECEA;color:#8E2A1E;border-radius:12px;padding:14px 16px;font-size:13.5px}
+
+/* Fluent Forms dans l'étape 3 : aux couleurs de la maquette */
+.ctb #fd-slot-form .ff-el-group{margin-bottom:14px}
+.ctb #fd-slot-form .ff-el-input--label label{font:600 14px var(--corps);color:var(--encre)}
+.ctb #fd-slot-form .ff-el-form-control{width:100%;font:500 15px var(--corps);color:var(--encre);border:1.5px solid var(--trait);border-radius:12px;padding:13px 14px;min-height:50px;background:#fff;box-shadow:none}
+.ctb #fd-slot-form .ff-el-form-control:focus{border-color:var(--bleu);box-shadow:0 0 0 3px rgba(29,84,104,.15);outline:none}
+.ctb #fd-slot-form .ff-el-is-error .ff-el-form-control{border-color:#C0392B}
+.ctb #fd-slot-form .ff-el-form-check{display:inline-flex;margin:0 8px 8px 0}
+.ctb #fd-slot-form .ff-el-form-check label{border:1.5px solid var(--trait);border-radius:100px;padding:8px 16px;font-size:14px;cursor:pointer}
+.ctb #fd-slot-form .ff-el-form-check input{accent-color:var(--orange);margin-right:6px}
+.ctb #fd-slot-form .ff-el-tc{font-size:12.5px;line-height:1.5}
+.ctb #fd-slot-form .ff-btn-submit{width:100%;min-height:48px;border-radius:18px!important;background:var(--orange)!important;color:var(--bleu-nuit)!important;font:600 14px var(--corps)!important;letter-spacing:.06em;text-transform:uppercase;border:0!important}
+.ctb #fd-slot-form .ff-btn-submit:hover{background:#F08A3A!important}
+
+@media (prefers-reduced-motion:reduce){
+  .ctb *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .ctb .rv{opacity:1;transform:none}
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1080px){
+  .ctb .menu{display:none}
+  .ctb .burger{display:flex}
+  .ctb .menu.ouvert{display:flex;flex-direction:column;position:absolute;top:calc(100% + 8px);left:0;right:0;background:var(--blanc);border-radius:24px;box-shadow:0 16px 36px rgba(13,42,54,.18);padding:10px}
+  .ctb .menu.ouvert a{padding:12px 16px}
+  .ctb .pied-grille{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ctb .hero-grille,.ctb .apropos,.ctb .offres,.ctb .stats,.ctb .methode-action{grid-template-columns:1fr}
+  .ctb .grille-3,.ctb .etapes{grid-template-columns:1fr}
+  .ctb .douleurs{grid-template-columns:1fr 1fr}
+  .ctb .etapes::before{display:none}
+  .ctb .apropos{gap:56px}
+  .ctb .methode-action{gap:40px}
+  .ctb .offre.vedette{transform:none}.ctb .offre.vedette:hover{transform:translateY(-4px)}
+}
+@media(max-width:860px){.ctb .fd{grid-template-columns:1fr}.ctb .fd-cote{display:none}}
+@media (max-width:640px){
+  .ctb .section{padding:72px 0}
+  .ctb .hero{padding-top:120px}
+  .ctb .nav-cta{display:none}
+  .ctb .logo img{height:44px;width:44px}
+  .ctb .logo-nom b{font-size:17px}
+  .ctb .douleurs{grid-template-columns:1fr}
+  .ctb .hero-visuel{padding:0 14px}
+  .ctb .bulle-1{left:0;bottom:8px}
+  .ctb .bulle-2{right:-4px;top:0}
+  .ctb .pied-grille{grid-template-columns:1fr}
+  .ctb .garantie-bloc{flex-direction:column;padding:22px}
+  .ctb .bas{padding-right:0}
+  .ctb #slot-langue{margin-left:0}
+}
+@media(max-width:560px){.ctb .fd-voile{padding:0;align-items:stretch}.ctb .fd{border-radius:0;max-height:100vh;height:100%}.ctb .fd-choix.c3{grid-template-columns:1fr}.ctb .fd-q{font-size:22px}.ctb .fd-corps{padding:22px 20px 26px}.ctb .fd-haut{padding:16px 18px 14px}}
+</style>
+
+<div class="ctb" id="top">
+<div class="progression" aria-hidden="true"></div>
+
+<!-- EN-TÊTE -->
+<header class="entete">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="logo" href="#top" aria-label="Coach Ton Bac, accueil"><img src="/wp-content/uploads/2026/12/logo-badge.png" alt="" width="400" height="400"><span class="logo-nom"><b>Coach Ton Bac</b><small>Bruno Bertin</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#top" aria-current="page">Accueil</a></li>
+      <li><a href="#solution">L'accompagnement</a></li>
+      <li><a href="#bruno">Qui suis-je ?</a></li>
+      <li><a href="#offres">Formules</a></li>
+      <li><a href="#avis">Résultats</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:6px">
+      <a class="btn btn-bleu nav-cta" href="#contact">Appel découverte</a>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grille">
+    <div>
+      <span class="pastille rv">Bac de français · Seconde et Première</span>
+      <h1 class="rv d1">Et si votre enfant abordait le bac de français avec <span class="accent">l'œil du correcteur</span> ?</h1>
+      <p class="intro rv d2">Un accompagnement exigeant, en visio, par un ancien examinateur du bac de français. Commentaire, dissertation, explication linéaire, entretien : votre enfant apprend à voir sa copie comme le jury la lira.</p>
+      <div class="hero-ctas rv d3">
+        <a class="btn btn-bleu" href="https://calendly.com/coachtonbac/appel-de-reservation">Réserver un appel découverte <i class="fl"></i></a>
+        <a class="lien" href="#solution">Découvrir l'accompagnement</a>
+      </div>
+      <p class="hero-preuve rv d3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Premier échange gratuit et sans engagement · 30 minutes en visio.</p>
+    </div>
+    <div class="hero-visuel rv d2">
+      <div class="rond"><img src="/wp-content/uploads/2026/12/visio-eleve.jpg" alt="Un lycéen suit un cours en visio avec Bruno Bertin" width="520" height="1012"></div>
+      <span class="halo" aria-hidden="true"></span>
+      <div class="bulle bulle-1">
+        <span class="ico-rond"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4520A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+        <div><b>+4 points en moyenne</b><span>entre le diagnostic et le bac <em class="ex">exemple</em></span></div>
+      </div>
+      <div class="bulle bulle-2"><b>20 ans</b><span>d'enseignement du français</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLÈME -->
+<section class="section">
+  <div class="wrap centre">
+    <span class="pastille rv">Vous reconnaissez votre enfant ?</span>
+    <h2 class="titre rv d1">Il travaille, il lit les œuvres, il révise.<br>Et pourtant, <span class="accent">ses notes stagnent</span>.</h2>
+    <div class="grille-4 douleurs">
+      <article class="douleur rv"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D5468" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h12"/></svg></span><h3>Un plafond de verre</h3><p>Il plafonne autour de 11 ou 12 alors qu'il est sérieux et vise beaucoup plus haut.</p></article>
+      <article class="douleur rv d1"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 3-3 3M12 17h.01"/></svg></span><h3>Une méthode floue</h3><p>Commentaire, dissertation : on lui demande de les réussir, sans vraiment lui montrer comment.</p></article>
+      <article class="douleur rv d2"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D5468" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><h3>Un dossier en jeu</h3><p>Parcoursup approche, et la note de français peut fragiliser un dossier par ailleurs solide.</p></article>
+      <article class="douleur rv d3"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v3"/></svg></span><h3>Un oral négligé</h3><p>L'écrit occupe toute l'année ; l'explication linéaire et l'entretien arrivent sans préparation.</p></article>
+    </div>
+    <p class="chute rv">C'est exactement pour ces élèves que j'ai créé <strong>Coach Ton Bac</strong>.</p>
+  </div>
+</section>
+
+<!-- L'EXPERT -->
+<section class="section fond" id="bruno">
+  <div class="wrap apropos">
+    <div class="forme rv">
+      <span class="carre" aria-hidden="true"></span>
+      <span class="trait-forme" aria-hidden="true"></span>
+      <div class="photo"><img src="/wp-content/uploads/2026/12/bruno.jpg" alt="Portrait de Bruno Bertin" width="960" height="1200"></div>
+    </div>
+    <div class="texte">
+      <span class="pastille rv" style="align-self:flex-start">Qui suis-je ?</span>
+      <h2 class="titre rv d1" style="margin-top:0">Un professeur qui connaît le bac de français <span class="accent">de l'intérieur</span>.</h2>
+      <p class="rv d2">Je m'appelle Bruno Bertin. Professeur de français et d'histoire-géographie de formation, j'enseigne depuis près de 20 ans, d'abord dans la région lyonnaise, aujourd'hui en accompagnement individuel.</p>
+      <ul class="coches sans-trait rv d2">
+        <li>Ancien examinateur et membre de jury au bac de français</li>
+        <li>Une lecture « chirurgicale » des copies : je sais où se gagnent et se perdent les points</li>
+        <li>Spécialiste de l'écrit et de l'oral de Première</li>
+      </ul>
+      <p class="citation-bruno rv d3">« La maîtrise vient de l'entraînement. »</p>
+    </div>
+  </div>
+</section>
+
+<!-- LA SOLUTION -->
+<section class="section" id="solution">
+  <div class="wrap centre">
+    <span class="pastille rv">La solution</span>
+    <h2 class="titre rv d1">Bien plus qu'un cours particulier :<br>un accompagnement <span class="accent">jusqu'au jour J</span>.</h2>
+    <p class="sous rv d2">Une méthode structurée et exigeante, pensée pour que votre enfant progresse vite et durablement.</p>
+    <div class="grille-3">
+      <article class="carte rv"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D5468" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></span><h3>Un parcours étape par étape</h3><p>Diagnostic, entraînement ciblé, conditions réelles : votre enfant sait toujours où il en est et ce qu'il travaille ensuite.</p></article>
+      <article class="carte rv d1"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><h3>Des séances en visio</h3><p>En direct avec moi, sur des sujets réels du bac : jamais seul face à sa copie.</p></article>
+      <article class="carte rv d2"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D5468" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span><h3>Des copies corrigées</h3><p>Chaque copie annotée selon la grille officielle, avec des pistes concrètes, pas une simple note.</p></article>
+      <article class="carte rv"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></span><h3>Des oraux blancs</h3><p>Explication linéaire, grammaire et entretien en conditions réelles, chronométrés et débriefés.</p></article>
+      <article class="carte rv d1"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D5468" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span><h3>Des réponses entre les séances</h3><p>Une question sur un sujet, un doute sur un plan ? Votre enfant m'écrit, je réponds.</p></article>
+      <article class="carte rv d2"><span class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span><h3>Des fiches méthode</h3><p>Commentaire, dissertation, explication linéaire, grammaire : l'essentiel de chaque épreuve, prêt à réviser.</p></article>
+    </div>
+    <div class="methode-action">
+      <figure class="cadre-copie rv">
+        <img src="/wp-content/uploads/2026/12/copie-corrigee.jpg" alt="Une copie d'élève corrigée à l'encre orange, ligne à ligne" width="478" height="1012">
+        <figcaption>Chaque copie, annotée ligne à ligne</figcaption>
+      </figure>
+      <div class="methode-texte rv d1">
+        <span class="pastille" style="align-self:flex-start">La méthode en action</span>
+        <h3>Une lecture <span class="accent">chirurgicale</span>, copie après copie.</h3>
+        <p>Je lis chaque copie comme un examinateur, ligne à ligne. Votre enfant reçoit des annotations précises, qui montrent ce qui fonctionne déjà et ce qui rapportera des points à la prochaine copie.</p>
+        <ul class="coches sans-trait">
+          <li>Ce qui est réussi est souligné, pour être reproduit</li>
+          <li>Chaque erreur est expliquée, avec la façon de la corriger</li>
+          <li>Une appréciation finale fixe l'objectif de la copie suivante</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CITATION -->
+<section class="bande-citation">
+  <div class="wrap centre">
+    <p class="grande-citation rv">« La maîtrise vient de <span class="accent">l'entraînement</span>. »</p>
+    <p class="rv d1" style="margin-top:28px"><a class="btn btn-orange" href="https://calendly.com/coachtonbac/appel-de-reservation">Réserver mon appel découverte <i class="fl"></i></a></p>
+    <p class="rv d2" style="margin-top:14px;font-size:13.5px;color:#C6D6DD">✓ Gratuit, sans engagement · places limitées chaque semaine</p>
+  </div>
+</section>
+
+<!-- PREUVES : chiffres, avis et cas sont des EXEMPLES, à remplacer avant de publier -->
+<section class="section fond" id="avis">
+  <div class="wrap centre">
+    <span class="pastille rv">Résultats</span>
+    <h2 class="titre rv d1">Ce que disent <span class="accent">les élèves et leurs parents</span>.</h2>
+    <p class="note-ex rv d2">Chiffres d'exemple, à remplacer par vos vrais résultats.</p>
+    <div class="stats">
+      <div class="stat rv"><b>+4 pts</b><span>de progression moyenne entre le diagnostic et le bac</span></div>
+      <div class="stat rv d1"><b>30+</b><span>élèves à 16/20 ou plus au bac de français</span></div>
+      <div class="stat rv d2"><b>5/5</b><span>de note moyenne sur Google</span></div>
+    </div>
+    <div class="grille-3">
+      <article class="avis rv"><p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p><p class="citation">« [Avis réel n°1, copié depuis la fiche Google] »</p><p class="auteur">[Prénom, parent d'élève]</p></article>
+      <article class="avis rv d1"><p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p><p class="citation">« [Avis réel n°2] »</p><p class="auteur">[Prénom, élève de Première]</p></article>
+      <article class="avis rv d2"><p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p><p class="citation">« [Avis réel n°3] »</p><p class="auteur">[Prénom, parent]</p></article>
+    </div>
+    <h3 class="titre-cas rv">Ils ont progressé : <span class="accent">5 parcours d'élèves</span></h3>
+    <p class="note-ex rv">Cas d'exemple : remplacez chaque champ entre crochets par un cas réel.</p>
+    <div class="cas-grille">
+      <article class="cas rv"><div class="cas-haut"><span class="cas-nom">[Léa]</span><span class="cas-tag">Écrit</span></div><div class="cas-notes"><span><small>Au départ</small><b>[9/20]</b></span><i class="fl"></i><span><small>Au bac</small><b class="final">[15/20]</b></span></div><p><strong>Point de départ :</strong> [Une copie sans plan, des idées justes mais dispersées.]</p><p><strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines]</p></article>
+      <article class="cas rv"><div class="cas-haut"><span class="cas-nom">[Hugo]</span><span class="cas-tag">Oral</span></div><div class="cas-notes"><span><small>Au départ</small><b>[11/20]</b></span><i class="fl"></i><span><small>Au bac</small><b class="final">[16/20]</b></span></div><p><strong>Point de départ :</strong> [Une explication linéaire qui paraphrasait le texte.]</p><p><strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines]</p></article>
+      <article class="cas rv"><div class="cas-haut"><span class="cas-nom">[Inès]</span><span class="cas-tag">Écrit + oral</span></div><div class="cas-notes"><span><small>Au départ</small><b>[13/20]</b></span><i class="fl"></i><span><small>Au bac</small><b class="final">[18/20]</b></span></div><p><strong>Point de départ :</strong> [Bonne élève, mais bloquée par la dissertation.]</p><p><strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines]</p></article>
+      <article class="cas rv"><div class="cas-haut"><span class="cas-nom">[Tom]</span><span class="cas-tag">Écrit</span></div><div class="cas-notes"><span><small>Au départ</small><b>[8/20]</b></span><i class="fl"></i><span><small>Au bac</small><b class="final">[13/20]</b></span></div><p><strong>Point de départ :</strong> [Peu de confiance, méthode du commentaire inconnue.]</p><p><strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines]</p></article>
+      <article class="cas rv"><div class="cas-haut"><span class="cas-nom">[Chloé]</span><span class="cas-tag">Oral</span></div><div class="cas-notes"><span><small>Au départ</small><b>[12/20]</b></span><i class="fl"></i><span><small>Au bac</small><b class="final">[17/20]</b></span></div><p><strong>Point de départ :</strong> [Un entretien redouté et jamais préparé.]</p><p><strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines]</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULES -->
+<section class="section" id="offres">
+  <div class="wrap centre">
+    <span class="pastille rv">Les formules</span>
+    <h2 class="titre rv d1">Choisissez l'accompagnement<br><span class="accent">adapté à votre enfant</span>.</h2>
+    <p class="sous rv d2">Le premier échange est toujours gratuit et sans engagement.</p>
+    <div class="offres">
+      <article class="offre vedette rv">
+        <span class="badge-vedette">Le plus complet</span>
+        <h3>L'Atelier du bac de français</h3>
+        <p class="accroche">Des séances régulières et des corrections qui font la différence.</p>
+        <div class="rythme"><p class="prix" style="font-size:28px">Tarif sur appel diagnostic</p><p class="duree">Accompagnement sur 12 semaines</p></div>
+        <ul class="coches">
+          <li><strong>Une séance en visio chaque semaine</strong></li>
+          <li>Un parcours en 3 étapes : diagnostic, entraînement ciblé, conditions réelles</li>
+          <li>Vos copies corrigées et commentées</li>
+          <li>Vos oraux blancs analysés et débriefés</li>
+          <li>Vos questions par message entre les séances</li>
+          <li>Toutes les fiches méthode</li>
+          <li>Un mois offert si vous n'êtes pas satisfaits</li>
+        </ul>
+        <a class="btn btn-orange" href="https://calendly.com/coachtonbac/appel-de-reservation">Réserver mon appel diagnostic</a>
+      </article>
+      <article class="offre rv d1">
+        <h3>Stages pendant les vacances</h3>
+        <p class="accroche">Une préparation intensive en petit groupe.</p>
+        <p class="prix">289 € <small>le stage</small></p>
+        <p class="prix-bis">549 € <small>les 2 stages (écrit + oral)</small></p>
+        <ul class="coches">
+          <li>Stage écrit ou stage oral</li>
+          <li>Épreuves blanches corrigées</li>
+          <li>Dates : [VACANCES CONCERNÉES]</li>
+        </ul>
+        <a class="btn btn-ligne" href="https://calendly.com/coachtonbac/appel-de-reservation">Réserver un appel</a>
+      </article>
+    </div>
+    <div class="garantie-bloc rv">
+      <span class="ico-garantie" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div>
+        <h3>Avec l'Atelier, un mois offert si vous n'êtes pas satisfaits</h3>
+        <p>À la fin des 12 semaines, si vous estimez que votre enfant n'a pas progressé, je lui offre un mois d'accompagnement supplémentaire. Vous jugez sur pièces : ses copies corrigées, de la première à la dernière.</p>
+        <p><strong>Trois conditions</strong>, celles d'un élève qui a joué le jeu : avoir suivi au moins une séance par semaine, avoir réalisé l'intégralité des exercices et copies demandés, et avoir effectué au moins 50 % du parcours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRÉDIT D'IMPÔT : bloc retiré tant que la déclaration SAP n'est pas faite (voir 2-credit-impot-a-activer.html) -->
+
+<!-- COMMENT ÇA MARCHE -->
+<section class="section fond" id="contact">
+  <div class="wrap centre">
+    <span class="pastille rv">Comment ça marche ?</span>
+    <h2 class="titre rv d1">Tout commence par un appel <span class="accent">gratuit</span>.</h2>
+    <div class="etapes">
+      <div class="etape rv"><span class="num">1</span><h3>Réservez</h3><p>Choisissez un créneau de 30 minutes dans mon agenda en ligne.</p><span class="meta">via Calendly</span></div>
+      <div class="etape rv d1"><span class="num">2</span><h3>Faisons le point</h3><p>Niveau, objectifs, calendrier : je vous propose la formule la plus adaptée.</p><span class="meta">en visio · 30 min · gratuit</span></div>
+      <div class="etape rv d2"><span class="num">3</span><h3>Progressez</h3><p>On démarre par le diagnostic, puis l'entraînement ciblé jusqu'au jour J.</p><span class="meta">100 % en ligne</span></div>
+    </div>
+    <p class="rv" style="margin-top:48px"><a class="btn btn-bleu" href="https://calendly.com/coachtonbac/appel-de-reservation">Réserver mon appel gratuit <i class="fl"></i></a></p>
+    <p class="rv" style="margin-top:16px;font-size:14px">Ou écrivez-moi : <a href="mailto:contact@coachtonbac.fr">contact@coachtonbac.fr</a> · <a href="tel:+33684296300">06 84 29 63 00</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="wrap centre">
+    <span class="pastille rv">FAQ</span>
+    <h2 class="titre rv d1">Les questions que les parents<br><span class="accent">me posent avant de commencer</span>.</h2>
+    <div class="faq">
+      <details class="rv"><summary>En quoi consiste l'Atelier du bac de français ?<span class="plus" aria-hidden="true"></span></summary><p>Un suivi de 12 semaines qui réunit des séances régulières en visio, des copies corrigées et commentées, des oraux blancs, des questions par message entre les séances et toutes les fiches méthode. Le parcours suit trois étapes : diagnostic, entraînement ciblé, conditions réelles.</p></details>
+      <details class="rv"><summary>Qui est votre professeur ?<span class="plus" aria-hidden="true"></span></summary><p>Bruno Bertin, professeur de français et d'histoire-géographie de formation, près de 20 ans d'enseignement, ancien examinateur et membre de jury au bac de français. C'est lui qui assure chaque séance et corrige chaque copie.</p></details>
+      <details class="rv"><summary>Combien coûte l'accompagnement ?<span class="plus" aria-hidden="true"></span></summary><p>Les stages de vacances coûtent 289 € l'unité, ou 549 € pour le stage écrit et le stage oral. Le tarif de l'Atelier est fixé lors de l'appel diagnostic, selon le niveau et les objectifs de l'élève.</p></details>
+      <details class="rv"><summary>Atelier ou stage : que choisir ?<span class="plus" aria-hidden="true"></span></summary><p>L'Atelier convient à l'élève qui veut progresser durablement, sur plusieurs mois, avec un suivi régulier. Le stage convient à celui qui a besoin d'un coup d'accélérateur juste avant une échéance. L'appel découverte sert justement à trancher ensemble.</p></details>
+      <details class="rv"><summary>Proposez-vous des cours ponctuels, à l'heure ?<span class="plus" aria-hidden="true"></span></summary><p>Oui, à 70 € l'heure en visio, en complément de l'Atelier ou d'un stage, pour travailler un point précis ou préparer une échéance.</p></details>
+      <details class="rv"><summary>Mon enfant a déjà de bonnes notes. L'accompagnement est-il utile ?<span class="plus" aria-hidden="true"></span></summary><p>Oui : passer de 14 à 17 demande une méthode précise, celle qu'applique le jury. C'est souvent là que l'accompagnement fait la plus grande différence.</p></details>
+      <details class="rv"><summary>Mon enfant est en Seconde. Peut-il commencer ?<span class="plus" aria-hidden="true"></span></summary><p>Oui, bien sûr. J'accompagne aussi les élèves de Seconde : prendre de l'avance sur la méthode du commentaire et de la dissertation permet d'aborder la Première, et le bac, sereinement.</p></details>
+      <details class="rv" data-ci-seul hidden><summary>Le crédit d'impôt de 50 % s'applique-t-il ?<span class="plus" aria-hidden="true"></span></summary><p>Oui, avec les cours à domicile ou la formule hybride (domicile + visio) : vous récupérez 50 % des sommes versées, soit 35 € au lieu de 70 € de l'heure. Les cours uniquement en visio n'y ouvrent pas droit. Nous vérifions ensemble votre situation lors de l'appel découverte.</p></details>
+      <details class="rv"><summary>Comment se passent les corrections de copies ?<span class="plus" aria-hidden="true"></span></summary><p>Votre enfant photographie sa copie et la dépose dans son espace en ligne (Drive ou espace membre). Je la corrige selon la grille officielle du bac, avec des annotations précises et des pistes concrètes pour la suivante, puis nous la reprenons ensemble en séance.</p></details>
+      <details class="rv"><summary>Quels résultats obtiennent les élèves ?<span class="plus" aria-hidden="true"></span></summary><p>Chaque parcours est différent. Vous trouverez plus haut, dans la rubrique « Ils ont progressé », des cas d'élèves accompagnés : leur point de départ, leur travail et leur note au bac.</p></details>
+      <details class="rv"><summary>Comment démarrer ?<span class="plus" aria-hidden="true"></span></summary><p>Réservez un appel découverte gratuit de 30 minutes dans mon agenda en ligne. Nous faisons le point sur le niveau, les objectifs et le calendrier, puis je vous propose la formule adaptée. Sans engagement.</p></details>
+      <details class="rv"><summary>Et si l'accompagnement ne convient pas ?<span class="plus" aria-hidden="true"></span></summary><p>À la fin des 12 semaines de l'Atelier, si vous estimez que votre enfant n'a pas progressé, je lui offre un mois d'accompagnement supplémentaire. Conditions : avoir suivi au moins une séance par semaine, réalisé l'intégralité des exercices et copies demandés, et effectué au moins 50 % du parcours.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- PIED DE PAGE -->
+<footer class="pied">
+  <div class="wrap">
+    <div class="pied-grille">
+      <div>
+        <p class="marque"><img src="/wp-content/uploads/2026/12/logo-badge.png" alt="" width="56" height="56">Coach Ton Bac</p>
+        <p style="margin-top:6px;max-width:300px">Bruno Bertin · Préparation au bac de français, en visio, en France et à l'étranger.</p>
+        <div class="reseaux"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">LinkedIn</a></div>
+      </div>
+      <div>
+        <p class="surtitre">Navigation</p>
+        <ul><li><a href="#top">Accueil</a></li><li><a href="#bruno">Qui suis-je ?</a></li><li><a href="#solution">L'accompagnement</a></li><li><a href="#offres">Formules</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <p class="surtitre">Derniers articles</p>
+        <ul><li><a href="#">[Titre d'article n°1]</a></li><li><a href="#">[Titre d'article n°2]</a></li><li><a href="#">[Titre d'article n°3]</a></li><li><a href="/blog/" style="color:var(--orange);font-weight:600">Tous les articles →</a></li></ul>
+      </div>
+      <div>
+        <p class="surtitre">Contact</p>
+        <ul><li><a href="tel:+33684296300">06 84 29 63 00</a></li><li><a href="mailto:contact@coachtonbac.fr">contact@coachtonbac.fr</a></li><li>Cours en visio, en France et à l'étranger</li></ul>
+        <a class="btn btn-orange" href="#contact" style="margin-top:18px">Appel découverte</a>
+      </div>
+    </div>
+    <div class="bas"><span>© 2026 Bruno Bertin · Coach Ton Bac</span><a href="/mentions-legales/">Mentions légales</a><a href="/cgv/">CGV</a><a href="/politique-de-confidentialite/">Politique de confidentialité</a><span id="slot-langue"></span></div>
+  </div>
+</footer>
+
+<!-- FORMULAIRE DE DEMANDE : étapes 1-2 ici, étape 3 = formulaire Fluent Forms déplacé dans #fd-slot-form -->
+<div class="fd-voile" id="fd" aria-hidden="true">
+ <div class="fd" role="dialog" aria-modal="true" aria-labelledby="fd-titre">
+  <aside class="fd-cote">
+   <p class="fd-marque"><img src="/wp-content/uploads/2026/12/logo-badge.png" alt="" width="54" height="54">Coach Ton Bac</p>
+   <ul><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span><b>Ancien examinateur</b> et membre de jury au bac de français.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg><span><b>20 ans d'enseignement</b> du français, et chaque copie corrigée par moi.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg><span><b>100 % en visio</b>, en France et à l'étranger.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg><span><b>Je vous rappelle moi-même</b> pour un premier échange gratuit, sans engagement.</span></li></ul>
+   <div class="fd-tel"><span>Une question ? Appelez-moi</span><a href="tel:+33684296300">06 84 29 63 00</a></div>
+  </aside>
+  <div class="fd-main">
+   <div class="fd-haut">
+    <button type="button" class="fd-rond" id="fd-retour" aria-label="Étape précédente" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <div class="fd-etat"><p id="fd-titre">Étape <b id="fd-n">1</b> sur 3 <span>· <span id="fd-etape-nom">Niveau</span></span></p><div class="fd-barres" aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
+    <button type="button" class="fd-rond" id="fd-fermer" aria-label="Fermer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+   </div>
+   <div class="fd-corps" id="fd-corps">
+    <div class="fd-etape" data-e="1">
+     <h2 class="fd-q">Quel est le niveau de l'élève ?</h2>
+     <div class="fd-cartes" data-g="niveau" data-un role="group" aria-label="Quel est le niveau de l'élève ?"><button type="button" class="fd-opt fd-carte" aria-pressed="false" data-v="Seconde"><span><b>Seconde</b><span>Prendre de l'avance sur la méthode</span></span><span class="fd-coche"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span></button><button type="button" class="fd-opt fd-carte" aria-pressed="false" data-v="Première"><span><b>Première</b><span>Bac de français : écrit et oral</span></span><span class="fd-coche"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span></button><button type="button" class="fd-opt fd-carte" aria-pressed="false" data-v="Autre situation"><span><b>Autre situation</b><span>Candidat libre, redoublement, autre…</span></span><span class="fd-coche"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span></button></div>
+     <p class="fd-err" aria-live="polite"></p>
+     <div class="fd-actions"><button type="button" class="btn btn-bleu" data-suiv>Suivant <i class="fl"></i></button></div>
+    </div>
+    <div class="fd-etape" data-e="2" hidden>
+     <h2 class="fd-q">En quelques secondes, je cerne votre besoin</h2>
+     <span class="fd-label">Vous êtes</span>
+     <div class="fd-choix c2" data-g="profil" data-un role="group" aria-label="Vous êtes"><button type="button" class="fd-opt" aria-pressed="false" data-v="Parent"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0114 0v1"/></svg>Parent</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Élève"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>Élève</button></div>
+     <span class="fd-label">Que faut-il travailler ?<small>Plusieurs choix possibles</small></span>
+     <div class="fd-choix c3" data-g="besoin" role="group" aria-label="Que faut-il travailler ?"><button type="button" class="fd-opt" aria-pressed="false" data-v="L'écrit (commentaire, dissertation)">L'écrit (commentaire, dissertation)</button><button type="button" class="fd-opt" aria-pressed="false" data-v="L'oral (explication, entretien)">L'oral (explication, entretien)</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Je ne sais pas encore">Je ne sais pas encore</button></div>
+     <span class="fd-label">Quand souhaitez-vous commencer ?</span>
+     <div class="fd-choix c3" data-g="debut" data-un role="group" aria-label="Quand souhaitez-vous commencer ?"><button type="button" class="fd-opt" aria-pressed="false" data-v="Dès que possible">Dès que possible</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Sous 2 à 3 semaines">Sous 2 à 3 semaines</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Plus tard dans l'année">Plus tard dans l'année</button></div>
+     <span class="fd-label">Où auraient lieu les cours ?</span>
+     <div class="fd-choix c3" data-g="lieu" data-un role="group" aria-label="Où auraient lieu les cours ?"><button type="button" class="fd-opt" aria-pressed="false" data-v="À domicile" data-ci="1">À domicile</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Hybride" data-ci="1">Hybride</button><button type="button" class="fd-opt" aria-pressed="false" data-v="En visio" data-ci="0">En visio</button></div>
+     <span class="fd-label">Quel accompagnement vous intéresse ?</span>
+     <div class="fd-choix c3" data-g="formule" data-un role="group" aria-label="Quel accompagnement vous intéresse ?"><button type="button" class="fd-opt" aria-pressed="false" data-v="L'Atelier (12 semaines)">L'Atelier (12 semaines)</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Cours ponctuels">Cours ponctuels</button><button type="button" class="fd-opt" aria-pressed="false" data-v="Je veux être conseillé">Je veux être conseillé</button></div>
+     <p class="fd-err" aria-live="polite"></p>
+     <div class="fd-actions"><button type="button" class="btn btn-bleu" data-suiv>Continuer <i class="fl"></i></button><a class="fd-lien" href="#offres" data-stage>Plutôt un stage pendant les vacances ? 289 € · 549 € les 2 →</a></div>
+    </div>
+    <div class="fd-etape" data-e="3" hidden>
+     <span class="fd-recap" id="fd-recap"></span>
+     <div id="fd-slot-form"></div>
+     <p class="fd-ci" id="fd-ci" hidden>✓ <span><b>Crédit d'impôt de 50 %</b> possible avec cette formule, selon conditions : 35 € au lieu de 70 € de l'heure.</span></p>
+    </div>
+    <div class="fd-etape fd-merci" data-e="4" hidden>
+     <div class="fd-ok"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+     <h3>Merci, votre demande est bien partie !</h3>
+     <p>Je vous rappelle au créneau choisi pour faire le point ensemble. Vous préférez fixer l'heure vous-même ?</p>
+     <a class="btn btn-bleu" href="https://calendly.com/coachtonbac/appel-de-reservation" target="_blank" rel="noopener">Choisir un créneau dans mon agenda <i class="fl"></i></a>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<a class="fab" href="https://calendly.com/coachtonbac/appel-de-reservation" aria-label="Réserver un appel découverte">
+  <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/></svg>
+</a>
+</div>
+
+<script>
+(function(){
+  if(window.__ctbV3)return; window.__ctbV3=true;
+  var R=document.querySelector('.ctb');
+  function pret(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);}
+
+  // Barre de progression
+  var bar=R.querySelector('.progression');
+  function prog(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')';}
+  window.addEventListener('scroll',prog,{passive:true});prog();
+
+  // Menu mobile
+  var b=R.querySelector('.burger'),m=document.getElementById('menu');
+  b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false');}});
+
+  // Apparition au défilement
+  var els=R.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e);});
+  } else { els.forEach(function(e){e.classList.add('vu');}); }
+
+  // Crédit d'impôt : tout s'active seulement si la section #credit-impot est sur la page
+  var CI=!!document.getElementById('credit-impot');
+  R.querySelectorAll('[data-ci-seul]').forEach(function(x){x.hidden=!CI;});
+
+  // Widgets Shortcode Elementor déplacés à leur place : formulaire Fluent Forms et sélecteur de langue
+  pret(function(){
+    var f=document.querySelector('.ctb-slot-form'),sf=document.getElementById('fd-slot-form');
+    if(f)sf.appendChild(f);else sf.innerHTML='<p class="fd-absent">Formulaire non connecté : ajoutez le widget Shortcode Fluent Forms avec la classe CSS « ctb-slot-form » (voir GUIDE.md). En attendant : <a href="tel:+33684296300">06 84 29 63 00</a>.</p>';
+    var l=document.querySelector('.ctb-slot-lang');if(l)document.getElementById('slot-langue').appendChild(l);
+  });
+
+  // Bascule FR/EN en gardant la position (même section, même endroit dans la section)
+  function blocs(){return [].slice.call(R.querySelectorAll('main > section, footer'));}
+  var mh=location.hash.match(/^#s=(\d+)-([\d.]+)$/);
+  if(mh){
+    if('scrollRestoration' in history)history.scrollRestoration='manual';
+    var go=function(){var bl=blocs()[+mh[1]];if(!bl)return;var r=bl.getBoundingClientRect();window.scrollTo(0,window.scrollY+r.top+parseFloat(mh[2])*r.height);};
+    var fin=function(){go();setTimeout(go,250);setTimeout(function(){go();history.replaceState(null,'',location.pathname+location.search);},700);};
+    if(document.readyState==='complete')fin();else window.addEventListener('load',fin);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('#slot-langue a[href]');if(!a)return;
+    var u;try{u=new URL(a.href,location.href);}catch(x){return;}
+    if(u.pathname===location.pathname||u.protocol.indexOf('http')!==0)return;
+    e.preventDefault();var bs=blocs(),i=0,fr=0;
+    for(var k=0;k<bs.length;k++){var r=bs[k].getBoundingClientRect();if(r.top<=1){i=k;fr=Math.min(1,-r.top/Math.max(1,r.height));}}
+    u.hash='s='+i+'-'+fr.toFixed(3);location.href=u.href;
+  });
+
+  // Formulaire de demande en 3 étapes
+  var M={noms:["Niveau","Situation","Coordonnées"],err1:"Choisissez une réponse pour continuer.",err2:"Répondez aux trois questions pour continuer."};
+  var v=document.getElementById('fd'),f=document.getElementById('fd-corps'),et=[].slice.call(f.querySelectorAll('.fd-etape')),
+      n=document.getElementById('fd-n'),nom=document.getElementById('fd-etape-nom'),barres=v.querySelectorAll('.fd-barres i'),
+      ret=document.getElementById('fd-retour'),cur=1,dernier=null,envoye=false;
+  function val(g){return [].slice.call(f.querySelectorAll('[data-g="'+g+'"] [aria-pressed="true"]')).map(function(x){return x.dataset.v;});}
+  function cache(nm,valeur){var i=document.querySelector('#fd-slot-form [name="'+nm+'"]');if(i)i.value=valeur;}
+  function aller(k){cur=k;et.forEach(function(e){e.hidden=+e.dataset.e!==k;});
+    if(k<4){n.textContent=k;nom.textContent=M.noms[k-1];}
+    barres.forEach(function(x,i){x.classList.toggle('on',i<Math.min(k,3));});
+    ret.hidden=(k===1||k===4);
+    if(k===3){
+      var lb=f.querySelector('[data-g="lieu"] [aria-pressed="true"]');
+      document.getElementById('fd-ci').hidden=!(CI&&lb&&lb.dataset.ci==='1');
+      var r=[val('niveau')[0]].concat(val('lieu'),val('formule')).filter(Boolean);
+      document.getElementById('fd-recap').textContent='✓ '+r.join(' · ');
+      ['niveau','profil','besoin','debut','lieu','formule'].forEach(function(g){cache(g,val(g).join(', '));});
+    }
+    var x=f.querySelector('.fd-etape:not([hidden]) .fd-opt, .fd-etape:not([hidden]) input:not([type=hidden]), .fd-etape:not([hidden]) .btn');if(x)x.focus({preventScroll:true});
+    f.scrollTop=0;}
+  function ouvrir(e){if(e)e.preventDefault();dernier=document.activeElement;v.classList.add('ouvert');v.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';aller(envoye?4:(cur===4?1:cur));}
+  function fermer(){v.classList.remove('ouvert');v.setAttribute('aria-hidden','true');document.body.style.overflow='';if(dernier)dernier.focus();}
+  f.addEventListener('click',function(e){var o=e.target.closest('.fd-opt');if(!o)return;var g=o.parentNode;
+    if(g.hasAttribute('data-un')){g.querySelectorAll('.fd-opt').forEach(function(x){x.setAttribute('aria-pressed',x===o);});}
+    else o.setAttribute('aria-pressed',o.getAttribute('aria-pressed')!=='true');
+    o.closest('.fd-etape').querySelector('.fd-err').textContent='';
+    if(g.dataset.g==='niveau')setTimeout(function(){aller(2);},260);});
+  f.querySelectorAll('[data-suiv]').forEach(function(x){x.addEventListener('click',function(){
+    var err=x.closest('.fd-etape').querySelector('.fd-err');
+    if(cur===1&&!val('niveau').length){err.textContent=M.err1;return;}
+    if(cur===2&&(!val('profil').length||!val('besoin').length||!val('debut').length)){err.textContent=M.err2;return;}
+    aller(cur+1);});});
+  ret.addEventListener('click',function(){aller(cur-1);});
+  document.getElementById('fd-fermer').addEventListener('click',fermer);
+  v.addEventListener('click',function(e){if(e.target===v)fermer();});
+  document.addEventListener('keydown',function(e){if(!v.classList.contains('ouvert'))return;
+    if(e.key==='Escape')fermer();
+    if(e.key==='Tab'){var fo=[].slice.call(v.querySelectorAll('button,a[href],input:not([type=hidden]),select,textarea')).filter(function(x){return x.offsetParent!==null&&!x.disabled;});
+      if(!fo.length)return;var a=fo[0],z=fo[fo.length-1];
+      if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}}});
+  f.querySelector('[data-stage]').addEventListener('click',function(e){e.preventDefault();fermer();document.getElementById('offres').scrollIntoView({behavior:'smooth'});});
+  // Envoi réussi de Fluent Forms -> écran de remerciement
+  function succes(){envoye=true;aller(4);}
+  document.addEventListener('fluentform_submission_success',function(e){var fm=e.detail&&e.detail.form;fm=fm&&(fm.jquery?fm[0]:fm);if(!fm||document.getElementById('fd-slot-form').contains(fm))succes();});
+  pret(function(){if(window.jQuery)jQuery(document.body).on('fluentform_submission_success',function(ev,d){if(!envoye&&jQuery(ev.target).closest('#fd-slot-form').length)succes();});});
+  // Boutons qui ouvrent le formulaire
+  R.querySelectorAll('.nav-cta, .ci-carte .btn, .hero-ctas .btn, .fab, #contact .btn, .pied .btn-orange').forEach(function(x){x.addEventListener('click',ouvrir);});
+})();
+</script>

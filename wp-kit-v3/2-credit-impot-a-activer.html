@@ -1,0 +1,47 @@
+<!-- ============================================================
+  BLOC CRÉDIT D'IMPÔT · À N'AJOUTER QU'APRÈS la déclaration SAP (NOVA) validée
+  Où : dans le widget HTML de la page, juste AVANT la ligne
+       <!-- CRÉDIT D'IMPÔT : bloc retiré tant que la déclaration SAP n'est pas faite ... -->
+  Effet automatique : la question FAQ sur le crédit d'impôt et le message de l'étape 3 du formulaire apparaissent.
+  ============================================================ -->
+<style>
+.ctb .ci-grille{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;text-align:left}
+.ctb .ci-texte .titre{text-align:left;margin-top:12px}
+.ctb .ci-texte p{max-width:520px}
+.ctb .ci-modes{display:flex;flex-direction:column;gap:14px;margin:26px 0 0;padding:0;list-style:none}
+.ctb .ci-modes li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--trait);border-radius:16px;padding:16px 18px}
+.ctb .ci-modes li b{display:block;color:var(--encre);font-size:15px}
+.ctb .ci-modes li span{font-size:13.5px}
+.ctb .ci-modes .ci-ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--fond-orange);display:grid;place-items:center}
+.ctb .ci-modes li.vedette{border-color:var(--orange);box-shadow:0 10px 24px rgba(230,111,19,.12)}
+.ctb .ci-carte{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--bleu) 0%,var(--bleu-nuit) 100%);color:#C6D6DD;border-radius:26px;padding:44px 42px;box-shadow:0 24px 60px rgba(13,42,54,.25)}
+.ctb .ci-carte::after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;border:2px solid rgba(230,111,19,.4)}
+.ctb .ci-carte .ci-sur{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:0}
+.ctb .ci-carte .ci-cinquante{font-family:var(--titre);font-size:clamp(76px,9vw,118px);line-height:1;color:var(--orange);margin:12px 0 18px;font-weight:600}
+.ctb .ci-carte .ci-prix{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 14px;margin:0 0 18px;color:#fff}
+.ctb .ci-prix s{font-size:22px;color:#8FA8B3}
+.ctb .ci-prix b{font-family:var(--titre);font-size:44px;font-weight:600}
+.ctb .ci-prix small{font-size:14px;color:#C6D6DD}
+.ctb .ci-carte p{margin:0 0 12px;font-size:14.5px;line-height:1.6}
+.ctb .ci-note{font-size:12px!important;color:#8FA8B3;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;margin-top:18px!important}
+.ctb .ci-carte .btn{margin-top:10px}
+@media(max-width:900px){.ctb .ci-grille{grid-template-columns:1fr;gap:36px}.ctb .ci-carte{padding:34px 28px}}
+</style>
+<section class="section fond" id="credit-impot">
+  <div class="wrap ci-grille">
+    <div class="ci-texte rv">
+      <span class="pastille">Crédit d'impôt</span>
+      <h2 class="titre">Des cours qui peuvent vous coûter <span class="accent">moitié moins</span>.</h2>
+      <p>Avec la formule hybride, les séances à domicile et en visio forment un seul accompagnement. Selon votre situation, il ouvre droit au crédit d'impôt de 50 % pour services à la personne.</p>
+      <ul class="ci-modes"><li><span class="ci-ico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4520A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span><span><b>À domicile</b><span>Les séances en présentiel, chez vous</span></span></li><li class="vedette"><span class="ci-ico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4520A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l6-5 6 5v9H3z"/><rect x="14" y="12" width="8" height="6" rx="1"/></svg></span><span><b>Hybride : domicile + visio</b><span>La souplesse de la visio, avec le crédit d'impôt</span></span></li><li><span class="ci-ico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B4520A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><span><b>100 % en visio</b><span>Partout en France et à l'étranger, sans crédit d'impôt</span></span></li></ul>
+    </div>
+    <div class="ci-carte rv d1">
+      <p class="ci-sur">Formule hybride · crédit d'impôt</p>
+      <p class="ci-cinquante">−50 %</p>
+      <p class="ci-prix"><s>70 €/h</s><b>35 €</b><small>/ heure après crédit d'impôt*</small></p>
+      <p>Vous payez 70 € l'heure, l'État vous en rembourse la moitié. Avec l'avance immédiate, la réduction peut même s'appliquer dès le paiement.</p>
+      <a class="btn btn-orange" href="#contact">Vérifier mon éligibilité</a>
+      <p class="ci-note">* Selon conditions : foyer fiscal en France (imposable ou non), cours à domicile ou formule hybride incluant des séances à domicile. Les cours uniquement en visio n'y ouvrent pas droit.</p>
+    </div>
+  </div>
+</section>
