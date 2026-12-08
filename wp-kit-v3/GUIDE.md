@@ -32,6 +32,7 @@ Note le **numéro du formulaire** (shortcode `[fluentform id="…"]`).
 5. En dessous, un autre widget **Shortcode** : `[language-switcher]`. Classes CSS : `ctb-slot-lang`.
    (Le script place lui-même le formulaire dans l'étape 3 et le sélecteur FR | EN dans le pied de page.)
 6. Enregistre en **brouillon**, puis Aperçu.
+7. Réglages > TranslatePress > onglet **Sélecteur de langues** > **Floating** : décoche « Activer le sélecteur flottant » > Enregistrer les modifications. (Activé par défaut, il ajoute un 2<sup>e</sup> sélecteur en bas à droite, par-dessus le bouton rond du kit.)
 
 ## 4. Tester (10 min)
 - Clique sur « Réserver un appel découverte » : le formulaire s'ouvre et passe les étapes 1 → 2 → 3.
@@ -48,5 +49,6 @@ Note le **numéro du formulaire** (shortcode `[fluentform id="…"]`).
 
 ## 6. Plus tard
 - **Crédit d'impôt** : seulement si tu proposes des cours à domicile (les cours 100 % visio n'y ouvrent pas droit) et une fois la déclaration SAP validée sur NOVA. Colle le fichier 2 dans le widget HTML, juste avant la ligne `<!-- CRÉDIT D'IMPÔT : bloc retiré…`. La question « Où auraient lieu les cours ? », la question de la FAQ et le message de l'étape 3 apparaissent alors d'eux-mêmes (le champ caché `lieu` reste vide d'ici là).
-- **Version anglaise** (environ 1 h 30) : ouvre `3-traduction-en.html` dans ton navigateur (mode d'emploi en haut) et, en parallèle, l'éditeur TranslatePress de la page d'accueil en English. Pour chaque ligne : Copier l'anglais > coller dans TranslatePress > Enregistrer > cocher « Fait ». Les lignes « bloc » se collent telles quelles, balises comprises (la classe `translation-block` est déjà en place dans le fichier 1). Les messages écrits par le script (étapes, erreurs) passent seuls en anglais. Même liste en tableur : `3-traduction-en.csv`. Pense à traduire aussi les libellés du formulaire Fluent Forms (section dédiée de l'outil). Les images sont dans `images/`.
+- **Version anglaise** (environ 1 h 30) : ouvre `3-traduction-en.html` dans ton navigateur (mode d'emploi en haut), et en parallèle l'éditeur TranslatePress (barre d'admin > Traduction du site > English). Pour chaque ligne : survole la phrase > crayon > Copier l'anglais > coller dans English > Enregistrer > cocher « Fait ». Les lignes « bloc » se collent telles quelles, balises comprises. Le script passe tout seul en anglais : les étapes et messages du formulaire, les textes des images et le numéro (+33). Le titre SEO et la description ne se traduisent qu'avec TranslatePress Pro. Même liste en tableur : `3-traduction-en.csv`. Les images sont dans `images/`.
+  Ce kit a été testé sur un vrai WordPress : WordPress 7.2, Elementor 4.4.3, Fluent Forms 6.2.18, TranslatePress 3.4.2.
 - **Polices** : elles sont chargées depuis Google Fonts. Pour le RGPD, mieux vaut les héberger sur ton serveur (à faire ensemble).

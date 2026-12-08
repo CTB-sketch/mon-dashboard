@@ -401,7 +401,7 @@ body:has(.ctb){margin:0}
       <p class="hero-preuve rv d3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E66F13" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Premier échange gratuit et sans engagement · 30 minutes en visio.</p>
     </div>
     <div class="hero-visuel rv d2">
-      <div class="rond"><img src="/wp-content/uploads/2026/12/visio-eleve.jpg" alt="Un lycéen suit un cours en visio avec Bruno Bertin" width="520" height="1012"></div>
+      <div class="rond"><img src="/wp-content/uploads/2026/12/visio-eleve.jpg" alt="Un lycéen suit un cours en visio avec Bruno Bertin" data-alt-en="A secondary-school student in an online lesson with Bruno Bertin" width="520" height="1012"></div>
       <span class="halo" aria-hidden="true"></span>
       <div class="bulle bulle-1">
         <span class="ico-rond"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4520A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
@@ -433,7 +433,7 @@ body:has(.ctb){margin:0}
     <div class="forme rv">
       <span class="carre" aria-hidden="true"></span>
       <span class="trait-forme" aria-hidden="true"></span>
-      <div class="photo"><img src="/wp-content/uploads/2026/12/bruno.jpg" alt="Portrait de Bruno Bertin" width="960" height="1200"></div>
+      <div class="photo"><img src="/wp-content/uploads/2026/12/bruno.jpg" alt="Portrait de Bruno Bertin" data-alt-en="Portrait of Bruno Bertin" width="960" height="1200"></div>
     </div>
     <div class="texte">
       <span class="pastille rv" style="align-self:flex-start">Qui suis-je ?</span>
@@ -465,7 +465,7 @@ body:has(.ctb){margin:0}
     </div>
     <div class="methode-action">
       <figure class="cadre-copie rv">
-        <img src="/wp-content/uploads/2026/12/copie-corrigee.jpg" alt="Une copie d'élève corrigée à l'encre orange, ligne à ligne" width="478" height="1012">
+        <img src="/wp-content/uploads/2026/12/copie-corrigee.jpg" alt="Une copie d'élève corrigée à l'encre orange, ligne à ligne" data-alt-en="A student&#39;s paper marked line by line in orange ink" width="478" height="1012">
         <figcaption>Chaque copie, annotée ligne à ligne</figcaption>
       </figure>
       <div class="methode-texte rv d1">
@@ -697,6 +697,9 @@ body:has(.ctb){margin:0}
   var R=document.querySelector('.ctb');
   // Textes écrits par le script : TranslatePress ne les voit pas, d'où les deux langues ici (la page anglaise a lang="en…")
   var EN=/^en/i.test(document.documentElement.lang||'');
+  // TranslatePress gratuit ne traduit ni les textes des images (alt) ni les nombres seuls : le script s'en charge
+  if(EN){R.querySelectorAll('[data-alt-en]').forEach(function(i){i.alt=i.getAttribute('data-alt-en');});
+    R.querySelectorAll('a[href="tel:+33684296300"]').forEach(function(a){if(a.textContent.trim()==='06 84 29 63 00')a.textContent='+33 6 84 29 63 00';});}
   function pret(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);}
 
   // Barre de progression

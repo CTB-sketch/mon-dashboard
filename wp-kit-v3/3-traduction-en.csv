@@ -1,270 +1,251 @@
 ﻿N°;Section;Type;Français;Anglais;Source
-1;Titre et description (SEO);titre de la page;Coach Ton Bac · Bruno Bertin · Préparation au bac de français;Coach Ton Bac · Bruno Bertin · French Baccalaureate (Bac de français) coaching;maquette EN
-2;Titre et description (SEO);méta-description;Cours particuliers en visio et stages pendant les vacances pour le bac de français, avec Bruno Bertin, ancien examinateur au bac.;Online one-to-one coaching and holiday intensives for the French Baccalaureate French exam, with Bruno Bertin, former official Bac examiner.;maquette EN
-3;En-tête;attribut aria-label;Navigation principale;Main navigation;maquette EN
-4;En-tête;attribut aria-label;Coach Ton Bac, accueil;Coach Ton Bac, home;maquette EN
-5;En-tête;texte;Coach Ton Bac;Coach Ton Bac;maquette EN
-6;En-tête;texte;Bruno Bertin;Bruno Bertin;maquette EN
-7;En-tête;texte;Accueil;Home;maquette EN
-8;En-tête;texte;L'accompagnement;The programme;maquette EN
-9;En-tête;texte;Qui suis-je ?;About me;maquette EN
-10;En-tête;texte;Formules;Options;maquette EN
-11;En-tête;texte;Résultats;Results;maquette EN
-12;En-tête;texte;Blog;Blog;maquette EN
-13;En-tête;texte;Contact;Contact;maquette EN
-14;En-tête;texte;Appel découverte;Free consultation;maquette EN
-15;En-tête;attribut aria-label;Ouvrir le menu;Open menu;maquette EN
-16;Haut de page;texte;Bac de français · Seconde et Première;French Bac · Seconde & Première (Years 11–12);maquette EN
-17;Haut de page;bloc;"Et si votre enfant abordait le bac de français avec <span class=""accent"">l'œil du correcteur</span> ?";"What if your child approached the French Bac <span class=""accent"">through the examiner's eyes</span>?";maquette EN
-18;Haut de page;texte;Un accompagnement exigeant, en visio, par un ancien examinateur du bac de français. Commentaire, dissertation, explication linéaire, entretien : votre enfant apprend à voir sa copie comme le jury la lira.;Rigorous online coaching from a former examiner of the French Baccalaureate's French exam (the <em>Bac de français</em>, sat at the end of Première). Textual commentary, essay, close reading, oral interview: your child learns to see their paper exactly as the examiners will read it.;maquette EN
-19;Haut de page;texte;Réserver un appel découverte;Book a free consultation;maquette EN
-20;Haut de page;texte;Découvrir l'accompagnement;Explore the programme;maquette EN
-21;Haut de page;texte;Premier échange gratuit et sans engagement · 30 minutes en visio.;First call free and with no obligation · 30 minutes by video.;maquette EN
-22;Haut de page;attribut alt;Un lycéen suit un cours en visio avec Bruno Bertin;A secondary-school student in an online lesson with Bruno Bertin;maquette EN
-23;Haut de page;texte;+4 points en moyenne;+4 points on average;maquette EN
-24;Haut de page;bloc;"entre le diagnostic et le bac <em class=""ex"">exemple</em>";"from first assessment to final exam (marked out of 20) <em class=""ex"">example</em>";maquette EN
-25;Haut de page;texte;20 ans;20 years;maquette EN
-26;Haut de page;texte;d'enseignement du français;teaching French;maquette EN
-27;Problème;texte;Vous reconnaissez votre enfant ?;Sound like your child?;maquette EN
-28;Problème;bloc;"Il travaille, il lit les œuvres, il révise.<br/>Et pourtant, <span class=""accent"">ses notes stagnent</span>.";"They work hard, read the set texts, revise.<br/>And yet <span class=""accent"">their marks won't move</span>.";maquette EN
-29;Problème;texte;Un plafond de verre;A glass ceiling;maquette EN
-30;Problème;texte;Il plafonne autour de 11 ou 12 alors qu'il est sérieux et vise beaucoup plus haut.;Stuck around 11 or 12 out of 20, despite being conscientious and aiming much higher.;maquette EN
-31;Problème;texte;Une méthode floue;An unclear method;maquette EN
-32;Problème;texte;Commentaire, dissertation : on lui demande de les réussir, sans vraiment lui montrer comment.;Commentary, essay: they are expected to master them, without ever really being shown how.;maquette EN
-33;Problème;texte;Un dossier en jeu;Applications at stake;maquette EN
-34;Problème;texte;Parcoursup approche, et la note de français peut fragiliser un dossier par ailleurs solide.;University applications are coming (Parcoursup in France, UCAS or US colleges abroad), and a weak French mark can undermine an otherwise strong profile.;maquette EN
-35;Problème;texte;Un oral négligé;A neglected oral;maquette EN
-36;Problème;texte;"L'écrit occupe toute l'année ; l'explication linéaire et l'entretien arrivent sans préparation.";"The written paper takes up the whole year; the close reading and the interview arrive unprepared.";maquette EN
-37;Problème;bloc;C'est exactement pour ces élèves que j'ai créé <strong>Coach Ton Bac</strong>.;These are exactly the students I created <strong>Coach Ton Bac</strong> for.;maquette EN
-38;Qui suis-je ?;attribut alt;Portrait de Bruno Bertin;Portrait of Bruno Bertin;maquette EN
-39;Qui suis-je ?;bloc;"Un professeur qui connaît le bac de français <span class=""accent"">de l'intérieur</span>.";"A teacher who knows the French Bac <span class=""accent"">from the inside</span>.";maquette EN
-40;Qui suis-je ?;texte;Je m'appelle Bruno Bertin. Professeur de français et d'histoire-géographie de formation, j'enseigne depuis près de 20 ans, d'abord dans la région lyonnaise, aujourd'hui en accompagnement individuel.;I'm Bruno Bertin. A qualified teacher of French and of history-geography, I have been teaching for nearly 20 years, first in schools around Lyon, now through one-to-one coaching.;maquette EN
-41;Qui suis-je ?;texte;Ancien examinateur et membre de jury au bac de français;Former examiner and jury member for the French Bac;maquette EN
-42;Qui suis-je ?;texte;Une lecture « chirurgicale » des copies : je sais où se gagnent et se perdent les points;"A ""surgical"" reading of every paper: I know exactly where marks are won and lost";maquette EN
-43;Qui suis-je ?;texte;Spécialiste de l'écrit et de l'oral de Première;Specialist in the Première written and oral exams;maquette EN
-44;Qui suis-je ?;texte;« La maîtrise vient de l'entraînement. »;"""Mastery comes from practice.""";maquette EN
-45;La solution;texte;La solution;The solution;maquette EN
-46;La solution;bloc;"Bien plus qu'un cours particulier :<br/>un accompagnement <span class=""accent"">jusqu'au jour J</span>.";"Far more than private tuition:<br/>guidance <span class=""accent"">all the way to exam day</span>.";maquette EN
-47;La solution;texte;Une méthode structurée et exigeante, pensée pour que votre enfant progresse vite et durablement.;A structured, demanding method, designed so your child improves quickly and for good.;maquette EN
-48;La solution;texte;Un parcours étape par étape;A step-by-step pathway;maquette EN
-49;La solution;texte;Diagnostic, entraînement ciblé, conditions réelles : votre enfant sait toujours où il en est et ce qu'il travaille ensuite.;Assessment, targeted practice, exam conditions: your child always knows where they stand and what comes next.;maquette EN
-50;La solution;texte;Des séances en visio;Live video sessions;maquette EN
-51;La solution;texte;En direct avec moi, sur des sujets réels du bac : jamais seul face à sa copie.;Live with me, on real past Bac papers: never alone with the blank page.;maquette EN
-52;La solution;texte;Des copies corrigées;Marked papers;maquette EN
-53;La solution;texte;Chaque copie annotée selon la grille officielle, avec des pistes concrètes, pas une simple note.;Every paper annotated against the official marking criteria, with concrete next steps, not just a grade.;maquette EN
-54;La solution;texte;Des oraux blancs;Mock orals;maquette EN
-55;La solution;texte;Explication linéaire, grammaire et entretien en conditions réelles, chronométrés et débriefés.;Close reading, grammar question and interview under real exam conditions, timed and debriefed.;maquette EN
-56;La solution;texte;Des réponses entre les séances;Answers between sessions;maquette EN
-57;La solution;texte;Une question sur un sujet, un doute sur un plan ? Votre enfant m'écrit, je réponds.;A question about a topic, a doubt about an essay plan? Your child messages me, I reply.;maquette EN
-58;La solution;texte;Des fiches méthode;Method guides;maquette EN
-59;La solution;texte;Commentaire, dissertation, explication linéaire, grammaire : l'essentiel de chaque épreuve, prêt à réviser.;Commentary, essay, close reading, grammar: the essentials of each paper, ready to revise.;maquette EN
-60;La solution;attribut alt;Une copie d'élève corrigée à l'encre orange, ligne à ligne;A student's paper marked line by line in orange ink;maquette EN
-61;La solution;texte;Chaque copie, annotée ligne à ligne;Every paper, annotated line by line;maquette EN
-62;La solution;texte;La méthode en action;The method in action;maquette EN
-63;La solution;bloc;"Une lecture <span class=""accent"">chirurgicale</span>, copie après copie.";"A <span class=""accent"">surgical</span> reading, paper after paper.";maquette EN
-64;La solution;texte;Je lis chaque copie comme un examinateur, ligne à ligne. Votre enfant reçoit des annotations précises, qui montrent ce qui fonctionne déjà et ce qui rapportera des points à la prochaine copie.;I read every paper as an examiner would, line by line. Your child receives precise annotations showing what already works and what will earn marks on the next paper.;maquette EN
-65;La solution;texte;Ce qui est réussi est souligné, pour être reproduit;What works is underlined, so it can be repeated;maquette EN
-66;La solution;texte;Chaque erreur est expliquée, avec la façon de la corriger;Every mistake is explained, with how to fix it;maquette EN
-67;La solution;texte;Une appréciation finale fixe l'objectif de la copie suivante;A final comment sets the goal for the next paper;maquette EN
-68;Citation;bloc;"« La maîtrise vient de <span class=""accent"">l'entraînement</span>. »";"""Mastery comes from <span class=""accent"">practice</span>.""";maquette EN
-69;Citation;texte;Réserver mon appel découverte;Book my free consultation;maquette EN
-70;Citation;texte;✓ Gratuit, sans engagement · places limitées chaque semaine;✓ Free, no obligation · limited places each week;maquette EN
-71;Résultats;bloc;"Ce que disent <span class=""accent"">les élèves et leurs parents</span>.";"What <span class=""accent"">students and parents</span> say.";maquette EN
-72;Résultats;texte;Chiffres d'exemple, à remplacer par vos vrais résultats.;Example figures, to be replaced with real results.;nouveau
-73;Résultats;texte;+4 pts;+4 pts;maquette EN
-74;Résultats;texte;de progression moyenne entre le diagnostic et le bac;average improvement (out of 20) from first assessment to exam;maquette EN
-75;Résultats;texte;30+;30+;maquette EN
-76;Résultats;texte;élèves à 16/20 ou plus au bac de français;students scoring 16/20 or above in the French Bac;maquette EN
-77;Résultats;texte;5/5;5/5;maquette EN
-78;Résultats;texte;de note moyenne sur Google;average rating on Google;maquette EN
-79;Résultats;attribut aria-label;5 étoiles sur 5;5 out of 5 stars;maquette EN
-80;Résultats;texte;« [Avis réel n°1, copié depuis la fiche Google] »;"""[Real review #1, copied from Google]""";maquette EN
-81;Résultats;texte;[Prénom, parent d'élève];[First name, parent];maquette EN
-82;Résultats;texte;« [Avis réel n°2] »;"""[Real review #2]""";maquette EN
-83;Résultats;texte;[Prénom, élève de Première];[First name, Première student];maquette EN
-84;Résultats;texte;« [Avis réel n°3] »;"""[Real review #3]""";maquette EN
-85;Résultats;texte;[Prénom, parent];[First name, parent];maquette EN
-86;Résultats;bloc;"Ils ont progressé : <span class=""accent"">5 parcours d'élèves</span>";"They made progress: <span class=""accent"">5 student journeys</span>";maquette EN
-87;Résultats;texte;Cas d'exemple : remplacez chaque champ entre crochets par un cas réel.;Example cases: replace each bracketed field with a real case.;nouveau
-88;Résultats;texte;[Léa];[Léa];maquette EN
-89;Résultats;texte;Écrit;Written;maquette EN
-90;Résultats;texte;Au départ;At the start;maquette EN
-91;Résultats;texte;[9/20];[9/20];maquette EN
-92;Résultats;texte;Au bac;In the exam;maquette EN
-93;Résultats;texte;[15/20];[15/20];maquette EN
-94;Résultats;bloc;<strong>Point de départ :</strong> [Une copie sans plan, des idées justes mais dispersées.];"<strong>Starting point:</strong> [Papers with no structure; sound ideas, but scattered.]";maquette EN
-95;Résultats;bloc;<strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines];<strong>What we worked on:</strong> [Method, exercises, number of weeks];maquette EN
-96;Résultats;texte;[Hugo];[Hugo];maquette EN
-97;Résultats;texte;Oral;Oral;maquette EN
-98;Résultats;texte;[11/20];[11/20];maquette EN
-99;Résultats;texte;[16/20];[16/20];maquette EN
-100;Résultats;bloc;<strong>Point de départ :</strong> [Une explication linéaire qui paraphrasait le texte.];<strong>Starting point:</strong> [A close reading that just paraphrased the text.];maquette EN
-101;Résultats;texte;[Inès];[Inès];maquette EN
-102;Résultats;texte;Écrit + oral;Written + oral;maquette EN
-103;Résultats;texte;[13/20];[13/20];maquette EN
-104;Résultats;texte;[18/20];[18/20];maquette EN
-105;Résultats;bloc;<strong>Point de départ :</strong> [Bonne élève, mais bloquée par la dissertation.];<strong>Starting point:</strong> [A strong student, held back by the essay.];maquette EN
-106;Résultats;texte;[Tom];[Tom];maquette EN
-107;Résultats;texte;[8/20];[8/20];maquette EN
-108;Résultats;bloc;<strong>Point de départ :</strong> [Peu de confiance, méthode du commentaire inconnue.];"<strong>Starting point:</strong> [Little confidence; commentary method unknown.]";maquette EN
-109;Résultats;texte;[Chloé];[Chloé];maquette EN
-110;Résultats;texte;[12/20];[12/20];maquette EN
-111;Résultats;texte;[17/20];[17/20];maquette EN
-112;Résultats;bloc;<strong>Point de départ :</strong> [Un entretien redouté et jamais préparé.];<strong>Starting point:</strong> [A dreaded, never-prepared interview.];maquette EN
-113;Formules;texte;Les formules;Options;maquette EN
-114;Formules;bloc;"Choisissez l'accompagnement<br/><span class=""accent"">adapté à votre enfant</span>.";"Choose the support<br/><span class=""accent"">that suits your child</span>.";maquette EN
-115;Formules;texte;Le premier échange est toujours gratuit et sans engagement.;The first conversation is always free and with no obligation.;maquette EN
-116;Formules;texte;Le plus complet;Most complete;maquette EN
-117;Formules;texte;L'Atelier du bac de français;The French Bac Atelier;maquette EN
-118;Formules;texte;Des séances régulières et des corrections qui font la différence.;Regular sessions and marking that make the difference.;maquette EN
-119;Formules;texte;Tarif sur appel diagnostic;Fee set during the assessment call;maquette EN
-120;Formules;texte;Accompagnement sur 12 semaines;12-week programme;maquette EN
-121;Formules;texte;Une séance en visio chaque semaine;One live video session every week;maquette EN
-122;Formules;texte;Un parcours en 3 étapes : diagnostic, entraînement ciblé, conditions réelles;A 3-stage pathway: assessment, targeted practice, exam conditions;maquette EN
-123;Formules;texte;Vos copies corrigées et commentées;Papers marked with detailed comments;maquette EN
-124;Formules;texte;Vos oraux blancs analysés et débriefés;Mock orals analysed and debriefed;maquette EN
-125;Formules;texte;Vos questions par message entre les séances;Questions by message between sessions;maquette EN
-126;Formules;texte;Toutes les fiches méthode;All the method guides;maquette EN
-127;Formules;texte;Un mois offert si vous n'êtes pas satisfaits;One extra month free if you're not satisfied;maquette EN
-128;Formules;texte;Réserver mon appel diagnostic;Book my assessment call;maquette EN
-129;Formules;texte;Stages pendant les vacances;Holiday intensives;maquette EN
-130;Formules;texte;Une préparation intensive en petit groupe.;Intensive preparation in a small group.;maquette EN
-131;Formules;bloc;289 € <small>le stage</small>;€289 <small>per course</small>;maquette EN
-132;Formules;bloc;549 € <small>les 2 stages (écrit + oral)</small>;€549 <small>for both courses (written + oral)</small>;maquette EN
-133;Formules;texte;Stage écrit ou stage oral;Written course or oral course;maquette EN
-134;Formules;texte;Épreuves blanches corrigées;Marked mock exams;maquette EN
-135;Formules;texte;Dates : [VACANCES CONCERNÉES];Dates: [SCHOOL HOLIDAYS];maquette EN
-136;Formules;texte;Réserver un appel;Book a call;maquette EN
-137;Formules;texte;Avec l'Atelier, un mois offert si vous n'êtes pas satisfaits;With the Atelier: one extra month free if you're not satisfied;maquette EN
-138;Formules;texte;À la fin des 12 semaines, si vous estimez que votre enfant n'a pas progressé, je lui offre un mois d'accompagnement supplémentaire. Vous jugez sur pièces : ses copies corrigées, de la première à la dernière.;At the end of the 12 weeks, if you feel your child has not progressed, I will give them an extra month of coaching free of charge. You judge on the evidence: their marked papers, from first to last.;maquette EN
-139;Formules;bloc;<strong>Trois conditions</strong>, celles d'un élève qui a joué le jeu : avoir suivi au moins une séance par semaine, avoir réalisé l'intégralité des exercices et copies demandés, et avoir effectué au moins 50 % du parcours.;<strong>Three conditions</strong>, those of a student who played their part: attending at least one session a week, completing all the exercises and papers set, and completing at least 50% of the programme.;maquette EN
-140;Comment ça marche ?;texte;Comment ça marche ?;How does it work?;maquette EN
-141;Comment ça marche ?;bloc;"Tout commence par un appel <span class=""accent"">gratuit</span>.";"It all starts with a <span class=""accent"">free</span> call.";maquette EN
-142;Comment ça marche ?;texte;1;1;maquette EN
-143;Comment ça marche ?;texte;Réservez;Book;maquette EN
-144;Comment ça marche ?;texte;Choisissez un créneau de 30 minutes dans mon agenda en ligne.;Pick a 30-minute slot in my online calendar.;maquette EN
-145;Comment ça marche ?;texte;via Calendly;via Calendly;maquette EN
-146;Comment ça marche ?;texte;2;2;maquette EN
-147;Comment ça marche ?;texte;Faisons le point;Let's talk;maquette EN
-148;Comment ça marche ?;texte;Niveau, objectifs, calendrier : je vous propose la formule la plus adaptée.;Level, goals, timeline: I recommend the option that fits best.;maquette EN
-149;Comment ça marche ?;texte;en visio · 30 min · gratuit;by video · 30 min · free;maquette EN
-150;Comment ça marche ?;texte;3;3;maquette EN
-151;Comment ça marche ?;texte;Progressez;Progress;maquette EN
-152;Comment ça marche ?;texte;On démarre par le diagnostic, puis l'entraînement ciblé jusqu'au jour J.;We begin with an assessment, then targeted practice right up to exam day.;maquette EN
-153;Comment ça marche ?;texte;100 % en ligne;100% online;maquette EN
-154;Comment ça marche ?;texte;Réserver mon appel gratuit;Book my free call;maquette EN
-155;Comment ça marche ?;bloc;"Ou écrivez-moi : <a href=""mailto:contact@coachtonbac.fr"">contact@coachtonbac.fr</a> · <a href=""tel:+33684296300"">06 84 29 63 00</a>";"Or write to me: <a href=""mailto:contact@coachtonbac.fr"">contact@coachtonbac.fr</a> · <a href=""tel:+33684296300"">+33 6 84 29 63 00</a>";maquette EN
-156;FAQ;texte;FAQ;FAQ;maquette EN
-157;FAQ;bloc;"Les questions que les parents<br/><span class=""accent"">me posent avant de commencer</span>.";"Questions parents<br/><span class=""accent"">ask me before starting</span>.";maquette EN
-158;FAQ;texte;En quoi consiste l'Atelier du bac de français ?;What is the French Bac Atelier?;maquette EN
-159;FAQ;texte;Un suivi de 12 semaines qui réunit des séances régulières en visio, des copies corrigées et commentées, des oraux blancs, des questions par message entre les séances et toutes les fiches méthode. Le parcours suit trois étapes : diagnostic, entraînement ciblé, conditions réelles.;A 12-week programme combining regular live video sessions, marked and annotated papers, mock orals, questions by message between sessions and all the method guides. It follows three stages: assessment, targeted practice, exam conditions.;maquette EN
-160;FAQ;texte;Qui est votre professeur ?;Who is the teacher?;maquette EN
-161;FAQ;texte;Bruno Bertin, professeur de français et d'histoire-géographie de formation, près de 20 ans d'enseignement, ancien examinateur et membre de jury au bac de français. C'est lui qui assure chaque séance et corrige chaque copie.;Bruno Bertin, a qualified teacher of French and history-geography with nearly 20 years' experience, and a former examiner and jury member for the French Bac. He leads every session and marks every paper himself.;maquette EN
-162;FAQ;texte;Combien coûte l'accompagnement ?;How much does it cost?;maquette EN
-163;FAQ;texte;Les stages de vacances coûtent 289 € l'unité, ou 549 € pour le stage écrit et le stage oral. Le tarif de l'Atelier est fixé lors de l'appel diagnostic, selon le niveau et les objectifs de l'élève.;Holiday intensives cost €289 each, or €549 for both the written and oral courses. The Atelier fee is set during the assessment call, according to the student's level and goals.;maquette EN
-164;FAQ;texte;Atelier ou stage : que choisir ?;Atelier or intensive: which should we choose?;maquette EN
-165;FAQ;texte;L'Atelier convient à l'élève qui veut progresser durablement, sur plusieurs mois, avec un suivi régulier. Le stage convient à celui qui a besoin d'un coup d'accélérateur juste avant une échéance. L'appel découverte sert justement à trancher ensemble.;The Atelier suits a student who wants lasting progress over several months, with regular follow-up. An intensive suits one who needs a boost just before a deadline. The free consultation is exactly where we decide together.;maquette EN
-166;FAQ;texte;Proposez-vous des cours ponctuels, à l'heure ?;Do you offer one-off hourly lessons?;maquette EN
-167;FAQ;texte;Oui, à 70 € l'heure en visio, en complément de l'Atelier ou d'un stage, pour travailler un point précis ou préparer une échéance.;Yes, at €70 an hour by video, alongside the Atelier or an intensive, to work on a specific point or prepare for a deadline.;maquette EN
-168;FAQ;texte;Mon enfant a déjà de bonnes notes. L'accompagnement est-il utile ?;My child already gets good marks. Is coaching still worthwhile?;maquette EN
-169;FAQ;texte;Oui : passer de 14 à 17 demande une méthode précise, celle qu'applique le jury. C'est souvent là que l'accompagnement fait la plus grande différence.;Yes: moving from 14 to 17 out of 20 takes a precise method, the one the examiners apply. That is often where coaching makes the biggest difference.;maquette EN
-170;FAQ;texte;Mon enfant est en Seconde. Peut-il commencer ?;My child is in Seconde (Year 11). Can they start?;maquette EN
-171;FAQ;texte;Oui, bien sûr. J'accompagne aussi les élèves de Seconde : prendre de l'avance sur la méthode du commentaire et de la dissertation permet d'aborder la Première, et le bac, sereinement.;Of course. I also coach Seconde students: getting ahead on commentary and essay technique means they can approach Première, and the Bac, with confidence.;maquette EN
-172;FAQ;texte;Le crédit d'impôt de 50 % s'applique-t-il ?;Does the French 50% tax credit apply?;maquette EN
-173;FAQ;texte;Oui, avec les cours à domicile ou la formule hybride (domicile + visio) : vous récupérez 50 % des sommes versées, soit 35 € au lieu de 70 € de l'heure. Les cours uniquement en visio n'y ouvrent pas droit. Nous vérifions ensemble votre situation lors de l'appel découverte.;Yes, for home lessons or the hybrid option (home + video): you recover 50% of what you pay, i.e. €35 instead of €70 an hour. Online-only lessons do not qualify. We check your situation together during the free consultation.;maquette EN
-174;FAQ;texte;Comment se passent les corrections de copies ?;How does marking work?;maquette EN
-175;FAQ;texte;Votre enfant photographie sa copie et la dépose dans son espace en ligne (Drive ou espace membre). Je la corrige selon la grille officielle du bac, avec des annotations précises et des pistes concrètes pour la suivante, puis nous la reprenons ensemble en séance.;Your child photographs their paper and uploads it to their online space (Drive or members' area). I mark it against the official Bac criteria, with precise annotations and concrete pointers for the next one, then we go through it together in a session.;maquette EN
-176;FAQ;texte;Quels résultats obtiennent les élèves ?;What results do students achieve?;maquette EN
-177;FAQ;texte;Chaque parcours est différent. Vous trouverez plus haut, dans la rubrique « Ils ont progressé », des cas d'élèves accompagnés : leur point de départ, leur travail et leur note au bac.;"Every journey is different. In the ""They made progress"" section above you'll find real cases: their starting point, the work done and their final Bac mark.";maquette EN
-178;FAQ;texte;Comment démarrer ?;How do we get started?;maquette EN
-179;FAQ;texte;Réservez un appel découverte gratuit de 30 minutes dans mon agenda en ligne. Nous faisons le point sur le niveau, les objectifs et le calendrier, puis je vous propose la formule adaptée. Sans engagement.;Book a free 30-minute consultation in my online calendar. We review level, goals and timeline, then I recommend the right option. No obligation.;maquette EN
-180;FAQ;texte;Et si l'accompagnement ne convient pas ?;What if it isn't working for us?;maquette EN
-181;FAQ;texte;À la fin des 12 semaines de l'Atelier, si vous estimez que votre enfant n'a pas progressé, je lui offre un mois d'accompagnement supplémentaire. Conditions : avoir suivi au moins une séance par semaine, réalisé l'intégralité des exercices et copies demandés, et effectué au moins 50 % du parcours.;At the end of the 12-week Atelier, if you feel your child has not progressed, I give them an extra month of coaching free. Conditions: attending at least one session a week, completing all exercises and papers set, and completing at least 50% of the programme.;maquette EN
-182;Pied de page;texte;Bruno Bertin · Préparation au bac de français, en visio, en France et à l'étranger.;Bruno Bertin · French Bac preparation, online, for families in France and abroad.;maquette EN
-183;Pied de page;texte;Instagram;Instagram;maquette EN
-184;Pied de page;texte;TikTok;TikTok;maquette EN
-185;Pied de page;texte;LinkedIn;LinkedIn;maquette EN
-186;Pied de page;texte;Navigation;Navigation;maquette EN
-187;Pied de page;texte;Derniers articles;Latest articles;maquette EN
-188;Pied de page;texte;[Titre d'article n°1];[Article title #1];maquette EN
-189;Pied de page;texte;[Titre d'article n°2];[Article title #2];maquette EN
-190;Pied de page;texte;[Titre d'article n°3];[Article title #3];maquette EN
-191;Pied de page;texte;Tous les articles →;All articles →;maquette EN
-192;Pied de page;texte;06 84 29 63 00;+33 6 84 29 63 00;maquette EN
-193;Pied de page;texte;contact@coachtonbac.fr;contact@coachtonbac.fr;maquette EN
-194;Pied de page;texte;Cours en visio, en France et à l'étranger;Online lessons, worldwide;maquette EN
-195;Pied de page;texte;© 2026 Bruno Bertin · Coach Ton Bac;© 2026 Bruno Bertin · Coach Ton Bac;maquette EN
-196;Pied de page;texte;Mentions légales;Legal notice;maquette EN
-197;Pied de page;texte;CGV;Terms of sale;maquette EN
-198;Pied de page;texte;Politique de confidentialité;Privacy policy;maquette EN
-199;Formulaire (étapes 1 et 2);bloc;<b>Ancien examinateur</b> et membre de jury au bac de français.;<b>Former examiner</b> and jury member for the French Bac.;maquette EN
-200;Formulaire (étapes 1 et 2);bloc;<b>20 ans d'enseignement</b> du français, et chaque copie corrigée par moi.;<b>20 years teaching French</b>, and every paper marked by me personally.;maquette EN
-201;Formulaire (étapes 1 et 2);bloc;<b>100 % en visio</b>, en France et à l'étranger.;<b>100% online</b>, for families in France and abroad.;maquette EN
-202;Formulaire (étapes 1 et 2);bloc;<b>Je vous rappelle moi-même</b> pour un premier échange gratuit, sans engagement.;<b>I call you back myself</b> for a free, no-obligation first conversation.;maquette EN
-203;Formulaire (étapes 1 et 2);texte;Une question ? Appelez-moi;A question? Call me;maquette EN
-204;Formulaire (étapes 1 et 2);attribut aria-label;Étape précédente;Previous step;maquette EN
-205;Formulaire (étapes 1 et 2);bloc;"Étape <b id=""fd-n"">1</b> sur 3 <span>· <span id=""fd-etape-nom"">Niveau</span></span>";"Step <b id=""fd-n"">1</b> of 3 <span>· <span id=""fd-etape-nom"">Level</span></span>";maquette EN
-206;Formulaire (étapes 1 et 2);attribut aria-label;Fermer;Close;maquette EN
-207;Formulaire (étapes 1 et 2);texte;Quel est le niveau de l'élève ?;What is the student's level?;maquette EN
-208;Formulaire (étapes 1 et 2);texte;Seconde;Seconde (Year 11);maquette EN
-209;Formulaire (étapes 1 et 2);texte;Prendre de l'avance sur la méthode;Getting ahead on method;maquette EN
-210;Formulaire (étapes 1 et 2);texte;Première;Première (Year 12);maquette EN
-211;Formulaire (étapes 1 et 2);texte;Bac de français : écrit et oral;French Bac: written and oral;maquette EN
-212;Formulaire (étapes 1 et 2);texte;Autre situation;Other situation;maquette EN
-213;Formulaire (étapes 1 et 2);texte;Candidat libre, redoublement, autre…;Independent candidate, repeating a year, other…;maquette EN
-214;Formulaire (étapes 1 et 2);texte;Suivant;Next;maquette EN
-215;Formulaire (étapes 1 et 2);texte;En quelques secondes, je cerne votre besoin;In a few seconds, I'll understand what you need;maquette EN
-216;Formulaire (étapes 1 et 2);texte;Vous êtes;You are;maquette EN
-217;Formulaire (étapes 1 et 2);texte;Parent;A parent;maquette EN
-218;Formulaire (étapes 1 et 2);texte;Élève;A student;maquette EN
-219;Formulaire (étapes 1 et 2);bloc;Que faut-il travailler ?<small>Plusieurs choix possibles</small>;What needs work?<small>Select all that apply</small>;maquette EN
-220;Formulaire (étapes 1 et 2);attribut aria-label;Que faut-il travailler ?;What needs work?;maquette EN
-221;Formulaire (étapes 1 et 2);texte;L'écrit (commentaire, dissertation);Written paper (commentary, essay);maquette EN
-222;Formulaire (étapes 1 et 2);texte;L'oral (explication, entretien);Oral (close reading, interview);maquette EN
-223;Formulaire (étapes 1 et 2);texte;Je ne sais pas encore;Not sure yet;maquette EN
-224;Formulaire (étapes 1 et 2);texte;Quand souhaitez-vous commencer ?;When would you like to start?;maquette EN
-225;Formulaire (étapes 1 et 2);texte;Dès que possible;As soon as possible;maquette EN
-226;Formulaire (étapes 1 et 2);texte;Sous 2 à 3 semaines;Within 2–3 weeks;maquette EN
-227;Formulaire (étapes 1 et 2);texte;Plus tard dans l'année;Later this year;maquette EN
-228;Formulaire (étapes 1 et 2);texte;Où auraient lieu les cours ?;Where would lessons take place?;maquette EN
-229;Formulaire (étapes 1 et 2);texte;À domicile;At home;maquette EN
-230;Formulaire (étapes 1 et 2);texte;Hybride;Hybrid;maquette EN
-231;Formulaire (étapes 1 et 2);texte;En visio;Online;maquette EN
-232;Formulaire (étapes 1 et 2);texte;Quel accompagnement vous intéresse ?;Which option interests you?;maquette EN
-233;Formulaire (étapes 1 et 2);texte;L'Atelier (12 semaines);The Atelier (12 weeks);maquette EN
-234;Formulaire (étapes 1 et 2);texte;Cours ponctuels;One-off lessons;maquette EN
-235;Formulaire (étapes 1 et 2);texte;Je veux être conseillé;I'd like advice;maquette EN
-236;Formulaire (étapes 1 et 2);texte;Continuer;Continue;maquette EN
-237;Formulaire (étapes 1 et 2);texte;Plutôt un stage pendant les vacances ? 289 € · 549 € les 2 →;Prefer a holiday intensive? €289 · €549 for both →;maquette EN
-238;Formulaire (étapes 1 et 2);bloc;<b>Crédit d'impôt de 50 %</b> possible avec cette formule, selon conditions : 35 € au lieu de 70 € de l'heure.;<b>50% French tax credit</b> possible with this option, subject to conditions: €35 instead of €70 an hour.;maquette EN
-239;Formulaire (étapes 1 et 2);texte;Merci, votre demande est bien partie !;Thank you, your enquiry has been sent!;maquette EN
-240;Formulaire (étapes 1 et 2);texte;Je vous rappelle au créneau choisi pour faire le point ensemble. Vous préférez fixer l'heure vous-même ?;I will call you back at your chosen time (your local time) to talk things through. Prefer to pick a time yourself?;maquette EN
-241;Formulaire (étapes 1 et 2);texte;Choisir un créneau dans mon agenda;Choose a slot in my calendar;maquette EN
-242;Crédit d'impôt (plus tard);texte;Crédit d'impôt;Tax credit;maquette EN
-243;Crédit d'impôt (plus tard);bloc;"Des cours qui peuvent vous coûter <span class=""accent"">moitié moins</span>.";"Lessons that can cost you <span class=""accent"">half as much</span>.";maquette EN
-244;Crédit d'impôt (plus tard);texte;Avec la formule hybride, les séances à domicile et en visio forment un seul accompagnement. Selon votre situation, il ouvre droit au crédit d'impôt de 50 % pour services à la personne.;With the hybrid option, home lessons and video sessions form a single programme. Depending on your situation, it qualifies for France's 50% tax credit for home services.;maquette EN
-245;Crédit d'impôt (plus tard);texte;À domicile;At home;maquette EN
-246;Crédit d'impôt (plus tard);texte;Les séances en présentiel, chez vous;Face-to-face sessions in your home;maquette EN
-247;Crédit d'impôt (plus tard);texte;Hybride : domicile + visio;Hybrid: home + video;maquette EN
-248;Crédit d'impôt (plus tard);texte;La souplesse de la visio, avec le crédit d'impôt;The flexibility of video, with the tax credit;maquette EN
-249;Crédit d'impôt (plus tard);texte;100 % en visio;100% online;maquette EN
-250;Crédit d'impôt (plus tard);texte;Partout en France et à l'étranger, sans crédit d'impôt;In France and abroad, no tax credit;maquette EN
-251;Crédit d'impôt (plus tard);texte;Formule hybride · crédit d'impôt;Hybrid option · French tax credit;maquette EN
-252;Crédit d'impôt (plus tard);texte;−50 %;−50 %;maquette EN
-253;Crédit d'impôt (plus tard);texte;70 €/h;€70/h;maquette EN
-254;Crédit d'impôt (plus tard);texte;35 €;€35;maquette EN
-255;Crédit d'impôt (plus tard);texte;/ heure après crédit d'impôt*;/ hour after tax credit*;maquette EN
-256;Crédit d'impôt (plus tard);texte;Vous payez 70 € l'heure, l'État vous en rembourse la moitié. Avec l'avance immédiate, la réduction peut même s'appliquer dès le paiement.;You pay €70 an hour and the French state refunds half. With the immediate advance scheme, the reduction can even apply at the time of payment.;maquette EN
-257;Crédit d'impôt (plus tard);texte;Vérifier mon éligibilité;Check my eligibility;maquette EN
-258;Crédit d'impôt (plus tard);texte;* Selon conditions : foyer fiscal en France (imposable ou non), cours à domicile ou formule hybride incluant des séances à domicile. Les cours uniquement en visio n'y ouvrent pas droit.;* Subject to conditions: households resident for tax in France (taxable or not), home lessons or a hybrid option that includes home sessions. Online-only lessons do not qualify.;maquette EN
-259;Formulaire Fluent Forms (étape 3);texte;Votre prénom;First name;maquette EN
-260;Formulaire Fluent Forms (étape 3);texte;Votre nom;Last name;maquette EN
-261;Formulaire Fluent Forms (étape 3);texte;Votre e-mail;Email;maquette EN
-262;Formulaire Fluent Forms (étape 3);texte;Votre numéro;Phone number;maquette EN
-263;Formulaire Fluent Forms (étape 3);bloc;Quand préférez-vous être rappelé(e) ?<small>Plusieurs choix possibles</small> <small>(heure locale)</small>;When would you prefer a call?<small>Select all that apply</small> <small>(your local time)</small>;maquette EN
-264;Formulaire Fluent Forms (étape 3);texte;Midi;Lunchtime;maquette EN
-265;Formulaire Fluent Forms (étape 3);texte;Fin d'après-midi;Late afternoon;maquette EN
-266;Formulaire Fluent Forms (étape 3);texte;Soir;Evening;maquette EN
-267;Formulaire Fluent Forms (étape 3);texte;Week-end;Weekend;maquette EN
-268;Formulaire Fluent Forms (étape 3);bloc;"J'accepte que mes coordonnées soient utilisées pour me recontacter au sujet de ma demande. <a href=""#"">Politique de confidentialité</a>";"I agree that my details may be used to contact me about my enquiry. <a href=""#"">Privacy policy</a>";maquette EN
-269;Formulaire Fluent Forms (étape 3);texte;Être rappelé(e);Request a call back;maquette EN
+1;En-tête;attribut aria-label;Navigation principale;Main navigation;maquette EN
+2;En-tête;attribut aria-label;Coach Ton Bac, accueil;Coach Ton Bac, home;maquette EN
+3;En-tête;texte;Coach Ton Bac;Coach Ton Bac;maquette EN
+4;En-tête;texte;Bruno Bertin;Bruno Bertin;maquette EN
+5;En-tête;texte;Accueil;Home;maquette EN
+6;En-tête;texte;L'accompagnement;The programme;maquette EN
+7;En-tête;texte;Qui suis-je ?;About me;maquette EN
+8;En-tête;texte;Formules;Options;maquette EN
+9;En-tête;texte;Résultats;Results;maquette EN
+10;En-tête;texte;Blog;Blog;maquette EN
+11;En-tête;texte;Contact;Contact;maquette EN
+12;En-tête;texte;Appel découverte;Free consultation;maquette EN
+13;En-tête;attribut aria-label;Ouvrir le menu;Open menu;maquette EN
+14;Haut de page;texte;Bac de français · Seconde et Première;French Bac · Seconde & Première (Years 11–12);maquette EN
+15;Haut de page;bloc;"Et si votre enfant abordait le bac de français avec <span class=""accent"">l'œil du correcteur</span> ?";"What if your child approached the French Bac <span class=""accent"">through the examiner's eyes</span>?";maquette EN
+16;Haut de page;texte;Un accompagnement exigeant, en visio, par un ancien examinateur du bac de français. Commentaire, dissertation, explication linéaire, entretien : votre enfant apprend à voir sa copie comme le jury la lira.;Rigorous online coaching from a former examiner of the French Baccalaureate's French exam (the <em>Bac de français</em>, sat at the end of Première). Textual commentary, essay, close reading, oral interview: your child learns to see their paper exactly as the examiners will read it.;maquette EN
+17;Haut de page;texte;Réserver un appel découverte;Book a free consultation;maquette EN
+18;Haut de page;texte;Découvrir l'accompagnement;Explore the programme;maquette EN
+19;Haut de page;texte;Premier échange gratuit et sans engagement · 30 minutes en visio.;First call free and with no obligation · 30 minutes by video.;maquette EN
+20;Haut de page;texte;+4 points en moyenne;+4 points on average;maquette EN
+21;Haut de page;bloc;"entre le diagnostic et le bac <em class=""ex"">exemple</em>";"from first assessment to final exam (marked out of 20) <em class=""ex"">example</em>";maquette EN
+22;Haut de page;texte;20 ans;20 years;maquette EN
+23;Haut de page;texte;d'enseignement du français;teaching French;maquette EN
+24;Problème;texte;Vous reconnaissez votre enfant ?;Sound like your child?;maquette EN
+25;Problème;bloc;"Il travaille, il lit les œuvres, il révise.<br>Et pourtant, <span class=""accent"">ses notes stagnent</span>.";"They work hard, read the set texts, revise.<br>And yet <span class=""accent"">their marks won't move</span>.";maquette EN
+26;Problème;texte;Un plafond de verre;A glass ceiling;maquette EN
+27;Problème;texte;Il plafonne autour de 11 ou 12 alors qu'il est sérieux et vise beaucoup plus haut.;Stuck around 11 or 12 out of 20, despite being conscientious and aiming much higher.;maquette EN
+28;Problème;texte;Une méthode floue;An unclear method;maquette EN
+29;Problème;texte;Commentaire, dissertation : on lui demande de les réussir, sans vraiment lui montrer comment.;Commentary, essay: they are expected to master them, without ever really being shown how.;maquette EN
+30;Problème;texte;Un dossier en jeu;Applications at stake;maquette EN
+31;Problème;texte;Parcoursup approche, et la note de français peut fragiliser un dossier par ailleurs solide.;University applications are coming (Parcoursup in France, UCAS or US colleges abroad), and a weak French mark can undermine an otherwise strong profile.;maquette EN
+32;Problème;texte;Un oral négligé;A neglected oral;maquette EN
+33;Problème;texte;"L'écrit occupe toute l'année ; l'explication linéaire et l'entretien arrivent sans préparation.";"The written paper takes up the whole year; the close reading and the interview arrive unprepared.";maquette EN
+34;Problème;bloc;C'est exactement pour ces élèves que j'ai créé <strong>Coach Ton Bac</strong>.;These are exactly the students I created <strong>Coach Ton Bac</strong> for.;maquette EN
+35;Qui suis-je ?;bloc;"Un professeur qui connaît le bac de français <span class=""accent"">de l'intérieur</span>.";"A teacher who knows the French Bac <span class=""accent"">from the inside</span>.";maquette EN
+36;Qui suis-je ?;texte;Je m'appelle Bruno Bertin. Professeur de français et d'histoire-géographie de formation, j'enseigne depuis près de 20 ans, d'abord dans la région lyonnaise, aujourd'hui en accompagnement individuel.;I'm Bruno Bertin. A qualified teacher of French and of history-geography, I have been teaching for nearly 20 years, first in schools around Lyon, now through one-to-one coaching.;maquette EN
+37;Qui suis-je ?;texte;Ancien examinateur et membre de jury au bac de français;Former examiner and jury member for the French Bac;maquette EN
+38;Qui suis-je ?;texte;Une lecture « chirurgicale » des copies : je sais où se gagnent et se perdent les points;"A ""surgical"" reading of every paper: I know exactly where marks are won and lost";maquette EN
+39;Qui suis-je ?;texte;Spécialiste de l'écrit et de l'oral de Première;Specialist in the Première written and oral exams;maquette EN
+40;Qui suis-je ?;texte;« La maîtrise vient de l'entraînement. »;"""Mastery comes from practice.""";maquette EN
+41;La solution;texte;La solution;The solution;maquette EN
+42;La solution;bloc;"Bien plus qu'un cours particulier :<br>un accompagnement <span class=""accent"">jusqu'au jour J</span>.";"Far more than private tuition:<br>guidance <span class=""accent"">all the way to exam day</span>.";maquette EN
+43;La solution;texte;Une méthode structurée et exigeante, pensée pour que votre enfant progresse vite et durablement.;A structured, demanding method, designed so your child improves quickly and for good.;maquette EN
+44;La solution;texte;Un parcours étape par étape;A step-by-step pathway;maquette EN
+45;La solution;texte;Diagnostic, entraînement ciblé, conditions réelles : votre enfant sait toujours où il en est et ce qu'il travaille ensuite.;Assessment, targeted practice, exam conditions: your child always knows where they stand and what comes next.;maquette EN
+46;La solution;texte;Des séances en visio;Live video sessions;maquette EN
+47;La solution;texte;En direct avec moi, sur des sujets réels du bac : jamais seul face à sa copie.;Live with me, on real past Bac papers: never alone with the blank page.;maquette EN
+48;La solution;texte;Des copies corrigées;Marked papers;maquette EN
+49;La solution;texte;Chaque copie annotée selon la grille officielle, avec des pistes concrètes, pas une simple note.;Every paper annotated against the official marking criteria, with concrete next steps, not just a grade.;maquette EN
+50;La solution;texte;Des oraux blancs;Mock orals;maquette EN
+51;La solution;texte;Explication linéaire, grammaire et entretien en conditions réelles, chronométrés et débriefés.;Close reading, grammar question and interview under real exam conditions, timed and debriefed.;maquette EN
+52;La solution;texte;Des réponses entre les séances;Answers between sessions;maquette EN
+53;La solution;texte;Une question sur un sujet, un doute sur un plan ? Votre enfant m'écrit, je réponds.;A question about a topic, a doubt about an essay plan? Your child messages me, I reply.;maquette EN
+54;La solution;texte;Des fiches méthode;Method guides;maquette EN
+55;La solution;texte;Commentaire, dissertation, explication linéaire, grammaire : l'essentiel de chaque épreuve, prêt à réviser.;Commentary, essay, close reading, grammar: the essentials of each paper, ready to revise.;maquette EN
+56;La solution;texte;Chaque copie, annotée ligne à ligne;Every paper, annotated line by line;maquette EN
+57;La solution;texte;La méthode en action;The method in action;maquette EN
+58;La solution;bloc;"Une lecture <span class=""accent"">chirurgicale</span>, copie après copie.";"A <span class=""accent"">surgical</span> reading, paper after paper.";maquette EN
+59;La solution;texte;Je lis chaque copie comme un examinateur, ligne à ligne. Votre enfant reçoit des annotations précises, qui montrent ce qui fonctionne déjà et ce qui rapportera des points à la prochaine copie.;I read every paper as an examiner would, line by line. Your child receives precise annotations showing what already works and what will earn marks on the next paper.;maquette EN
+60;La solution;texte;Ce qui est réussi est souligné, pour être reproduit;What works is underlined, so it can be repeated;maquette EN
+61;La solution;texte;Chaque erreur est expliquée, avec la façon de la corriger;Every mistake is explained, with how to fix it;maquette EN
+62;La solution;texte;Une appréciation finale fixe l'objectif de la copie suivante;A final comment sets the goal for the next paper;maquette EN
+63;Citation;bloc;"« La maîtrise vient de <span class=""accent"">l'entraînement</span>. »";"""Mastery comes from <span class=""accent"">practice</span>.""";maquette EN
+64;Citation;texte;Réserver mon appel découverte;Book my free consultation;maquette EN
+65;Citation;texte;✓ Gratuit, sans engagement · places limitées chaque semaine;✓ Free, no obligation · limited places each week;maquette EN
+66;Résultats;bloc;"Ce que disent <span class=""accent"">les élèves et leurs parents</span>.";"What <span class=""accent"">students and parents</span> say.";maquette EN
+67;Résultats;texte;Chiffres d'exemple, à remplacer par vos vrais résultats.;Example figures, to be replaced with real results.;nouveau
+68;Résultats;texte;+4 pts;+4 pts;maquette EN
+69;Résultats;texte;de progression moyenne entre le diagnostic et le bac;average improvement (out of 20) from first assessment to exam;maquette EN
+70;Résultats;texte;élèves à 16/20 ou plus au bac de français;students scoring 16/20 or above in the French Bac;maquette EN
+71;Résultats;texte;de note moyenne sur Google;average rating on Google;maquette EN
+72;Résultats;attribut aria-label;5 étoiles sur 5;5 out of 5 stars;maquette EN
+73;Résultats;texte;« [Avis réel n°1, copié depuis la fiche Google] »;"""[Real review #1, copied from Google]""";maquette EN
+74;Résultats;texte;[Prénom, parent d'élève];[First name, parent];maquette EN
+75;Résultats;texte;« [Avis réel n°2] »;"""[Real review #2]""";maquette EN
+76;Résultats;texte;[Prénom, élève de Première];[First name, Première student];maquette EN
+77;Résultats;texte;« [Avis réel n°3] »;"""[Real review #3]""";maquette EN
+78;Résultats;texte;[Prénom, parent];[First name, parent];maquette EN
+79;Résultats;bloc;"Ils ont progressé : <span class=""accent"">5 parcours d'élèves</span>";"They made progress: <span class=""accent"">5 student journeys</span>";maquette EN
+80;Résultats;texte;Cas d'exemple : remplacez chaque champ entre crochets par un cas réel.;Example cases: replace each bracketed field with a real case.;nouveau
+81;Résultats;texte;[Léa];[Léa];maquette EN
+82;Résultats;texte;Écrit;Written;maquette EN
+83;Résultats;texte;Au départ;At the start;maquette EN
+84;Résultats;texte;Au bac;In the exam;maquette EN
+85;Résultats;bloc;<strong>Point de départ :</strong> [Une copie sans plan, des idées justes mais dispersées.];"<strong>Starting point:</strong> [Papers with no structure; sound ideas, but scattered.]";maquette EN
+86;Résultats;bloc;<strong>Ce qu'on a travaillé :</strong> [Méthode, exercices, nombre de semaines];<strong>What we worked on:</strong> [Method, exercises, number of weeks];maquette EN
+87;Résultats;texte;[Hugo];[Hugo];maquette EN
+88;Résultats;texte;Oral;Oral;maquette EN
+89;Résultats;bloc;<strong>Point de départ :</strong> [Une explication linéaire qui paraphrasait le texte.];<strong>Starting point:</strong> [A close reading that just paraphrased the text.];maquette EN
+90;Résultats;texte;[Inès];[Inès];maquette EN
+91;Résultats;texte;Écrit + oral;Written + oral;maquette EN
+92;Résultats;bloc;<strong>Point de départ :</strong> [Bonne élève, mais bloquée par la dissertation.];<strong>Starting point:</strong> [A strong student, held back by the essay.];maquette EN
+93;Résultats;texte;[Tom];[Tom];maquette EN
+94;Résultats;bloc;<strong>Point de départ :</strong> [Peu de confiance, méthode du commentaire inconnue.];"<strong>Starting point:</strong> [Little confidence; commentary method unknown.]";maquette EN
+95;Résultats;texte;[Chloé];[Chloé];maquette EN
+96;Résultats;bloc;<strong>Point de départ :</strong> [Un entretien redouté et jamais préparé.];<strong>Starting point:</strong> [A dreaded, never-prepared interview.];maquette EN
+97;Formules;texte;Les formules;Options;maquette EN
+98;Formules;bloc;"Choisissez l'accompagnement<br><span class=""accent"">adapté à votre enfant</span>.";"Choose the support<br><span class=""accent"">that suits your child</span>.";maquette EN
+99;Formules;texte;Le premier échange est toujours gratuit et sans engagement.;The first conversation is always free and with no obligation.;maquette EN
+100;Formules;texte;Le plus complet;Most complete;maquette EN
+101;Formules;texte;L'Atelier du bac de français;The French Bac Atelier;maquette EN
+102;Formules;texte;Des séances régulières et des corrections qui font la différence.;Regular sessions and marking that make the difference.;maquette EN
+103;Formules;texte;Tarif sur appel diagnostic;Fee set during the assessment call;maquette EN
+104;Formules;texte;Accompagnement sur 12 semaines;12-week programme;maquette EN
+105;Formules;texte;Une séance en visio chaque semaine;One live video session every week;maquette EN
+106;Formules;texte;Un parcours en 3 étapes : diagnostic, entraînement ciblé, conditions réelles;A 3-stage pathway: assessment, targeted practice, exam conditions;maquette EN
+107;Formules;texte;Vos copies corrigées et commentées;Papers marked with detailed comments;maquette EN
+108;Formules;texte;Vos oraux blancs analysés et débriefés;Mock orals analysed and debriefed;maquette EN
+109;Formules;texte;Vos questions par message entre les séances;Questions by message between sessions;maquette EN
+110;Formules;texte;Toutes les fiches méthode;All the method guides;maquette EN
+111;Formules;texte;Un mois offert si vous n'êtes pas satisfaits;One extra month free if you're not satisfied;maquette EN
+112;Formules;texte;Réserver mon appel diagnostic;Book my assessment call;maquette EN
+113;Formules;texte;Stages pendant les vacances;Holiday intensives;maquette EN
+114;Formules;texte;Une préparation intensive en petit groupe.;Intensive preparation in a small group.;maquette EN
+115;Formules;bloc;289 € <small>le stage</small>;€289 <small>per course</small>;maquette EN
+116;Formules;bloc;549 € <small>les 2 stages (écrit + oral)</small>;€549 <small>for both courses (written + oral)</small>;maquette EN
+117;Formules;texte;Stage écrit ou stage oral;Written course or oral course;maquette EN
+118;Formules;texte;Épreuves blanches corrigées;Marked mock exams;maquette EN
+119;Formules;texte;Dates : [VACANCES CONCERNÉES];Dates: [SCHOOL HOLIDAYS];maquette EN
+120;Formules;texte;Réserver un appel;Book a call;maquette EN
+121;Formules;texte;Avec l'Atelier, un mois offert si vous n'êtes pas satisfaits;With the Atelier: one extra month free if you're not satisfied;maquette EN
+122;Formules;texte;À la fin des 12 semaines, si vous estimez que votre enfant n'a pas progressé, je lui offre un mois d'accompagnement supplémentaire. Vous jugez sur pièces : ses copies corrigées, de la première à la dernière.;At the end of the 12 weeks, if you feel your child has not progressed, I will give them an extra month of coaching free of charge. You judge on the evidence: their marked papers, from first to last.;maquette EN
+123;Formules;bloc;<strong>Trois conditions</strong>, celles d'un élève qui a joué le jeu : avoir suivi au moins une séance par semaine, avoir réalisé l'intégralité des exercices et copies demandés, et avoir effectué au moins 50 % du parcours.;<strong>Three conditions</strong>, those of a student who played their part: attending at least one session a week, completing all the exercises and papers set, and completing at least 50% of the programme.;maquette EN
+124;Comment ça marche ?;texte;Comment ça marche ?;How does it work?;maquette EN
+125;Comment ça marche ?;bloc;"Tout commence par un appel <span class=""accent"">gratuit</span>.";"It all starts with a <span class=""accent"">free</span> call.";maquette EN
+126;Comment ça marche ?;texte;Réservez;Book;maquette EN
+127;Comment ça marche ?;texte;Choisissez un créneau de 30 minutes dans mon agenda en ligne.;Pick a 30-minute slot in my online calendar.;maquette EN
+128;Comment ça marche ?;texte;via Calendly;via Calendly;maquette EN
+129;Comment ça marche ?;texte;Faisons le point;Let's talk;maquette EN
+130;Comment ça marche ?;texte;Niveau, objectifs, calendrier : je vous propose la formule la plus adaptée.;Level, goals, timeline: I recommend the option that fits best.;maquette EN
+131;Comment ça marche ?;texte;en visio · 30 min · gratuit;by video · 30 min · free;maquette EN
+132;Comment ça marche ?;texte;Progressez;Progress;maquette EN
+133;Comment ça marche ?;texte;On démarre par le diagnostic, puis l'entraînement ciblé jusqu'au jour J.;We begin with an assessment, then targeted practice right up to exam day.;maquette EN
+134;Comment ça marche ?;texte;100 % en ligne;100% online;maquette EN
+135;Comment ça marche ?;texte;Réserver mon appel gratuit;Book my free call;maquette EN
+136;Comment ça marche ?;bloc;"Ou écrivez-moi : <a href=""mailto:contact@coachtonbac.fr"">contact@coachtonbac.fr</a> · <a href=""tel:+33684296300"">06 84 29 63 00</a>";"Or write to me: <a href=""mailto:contact@coachtonbac.fr"">contact@coachtonbac.fr</a> · <a href=""tel:+33684296300"">+33 6 84 29 63 00</a>";maquette EN
+137;FAQ;texte;FAQ;FAQ;maquette EN
+138;FAQ;bloc;"Les questions que les parents<br><span class=""accent"">me posent avant de commencer</span>.";"Questions parents<br><span class=""accent"">ask me before starting</span>.";maquette EN
+139;FAQ;texte;En quoi consiste l'Atelier du bac de français ?;What is the French Bac Atelier?;maquette EN
+140;FAQ;texte;Un suivi de 12 semaines qui réunit des séances régulières en visio, des copies corrigées et commentées, des oraux blancs, des questions par message entre les séances et toutes les fiches méthode. Le parcours suit trois étapes : diagnostic, entraînement ciblé, conditions réelles.;A 12-week programme combining regular live video sessions, marked and annotated papers, mock orals, questions by message between sessions and all the method guides. It follows three stages: assessment, targeted practice, exam conditions.;maquette EN
+141;FAQ;texte;Qui est votre professeur ?;Who is the teacher?;maquette EN
+142;FAQ;texte;Bruno Bertin, professeur de français et d'histoire-géographie de formation, près de 20 ans d'enseignement, ancien examinateur et membre de jury au bac de français. C'est lui qui assure chaque séance et corrige chaque copie.;Bruno Bertin, a qualified teacher of French and history-geography with nearly 20 years' experience, and a former examiner and jury member for the French Bac. He leads every session and marks every paper himself.;maquette EN
+143;FAQ;texte;Combien coûte l'accompagnement ?;How much does it cost?;maquette EN
+144;FAQ;texte;Les stages de vacances coûtent 289 € l'unité, ou 549 € pour le stage écrit et le stage oral. Le tarif de l'Atelier est fixé lors de l'appel diagnostic, selon le niveau et les objectifs de l'élève.;Holiday intensives cost €289 each, or €549 for both the written and oral courses. The Atelier fee is set during the assessment call, according to the student's level and goals.;maquette EN
+145;FAQ;texte;Atelier ou stage : que choisir ?;Atelier or intensive: which should we choose?;maquette EN
+146;FAQ;texte;L'Atelier convient à l'élève qui veut progresser durablement, sur plusieurs mois, avec un suivi régulier. Le stage convient à celui qui a besoin d'un coup d'accélérateur juste avant une échéance. L'appel découverte sert justement à trancher ensemble.;The Atelier suits a student who wants lasting progress over several months, with regular follow-up. An intensive suits one who needs a boost just before a deadline. The free consultation is exactly where we decide together.;maquette EN
+147;FAQ;texte;Proposez-vous des cours ponctuels, à l'heure ?;Do you offer one-off hourly lessons?;maquette EN
+148;FAQ;texte;Oui, à 70 € l'heure en visio, en complément de l'Atelier ou d'un stage, pour travailler un point précis ou préparer une échéance.;Yes, at €70 an hour by video, alongside the Atelier or an intensive, to work on a specific point or prepare for a deadline.;maquette EN
+149;FAQ;texte;Mon enfant a déjà de bonnes notes. L'accompagnement est-il utile ?;My child already gets good marks. Is coaching still worthwhile?;maquette EN
+150;FAQ;texte;Oui : passer de 14 à 17 demande une méthode précise, celle qu'applique le jury. C'est souvent là que l'accompagnement fait la plus grande différence.;Yes: moving from 14 to 17 out of 20 takes a precise method, the one the examiners apply. That is often where coaching makes the biggest difference.;maquette EN
+151;FAQ;texte;Mon enfant est en Seconde. Peut-il commencer ?;My child is in Seconde (Year 11). Can they start?;maquette EN
+152;FAQ;texte;Oui, bien sûr. J'accompagne aussi les élèves de Seconde : prendre de l'avance sur la méthode du commentaire et de la dissertation permet d'aborder la Première, et le bac, sereinement.;Of course. I also coach Seconde students: getting ahead on commentary and essay technique means they can approach Première, and the Bac, with confidence.;maquette EN
+153;FAQ;texte;Le crédit d'impôt de 50 % s'applique-t-il ?;Does the French 50% tax credit apply?;maquette EN
+154;FAQ;texte;Oui, avec les cours à domicile ou la formule hybride (domicile + visio) : vous récupérez 50 % des sommes versées, soit 35 € au lieu de 70 € de l'heure. Les cours uniquement en visio n'y ouvrent pas droit. Nous vérifions ensemble votre situation lors de l'appel découverte.;Yes, for home lessons or the hybrid option (home + video): you recover 50% of what you pay, i.e. €35 instead of €70 an hour. Online-only lessons do not qualify. We check your situation together during the free consultation.;maquette EN
+155;FAQ;texte;Comment se passent les corrections de copies ?;How does marking work?;maquette EN
+156;FAQ;texte;Votre enfant photographie sa copie et la dépose dans son espace en ligne (Drive ou espace membre). Je la corrige selon la grille officielle du bac, avec des annotations précises et des pistes concrètes pour la suivante, puis nous la reprenons ensemble en séance.;Your child photographs their paper and uploads it to their online space (Drive or members' area). I mark it against the official Bac criteria, with precise annotations and concrete pointers for the next one, then we go through it together in a session.;maquette EN
+157;FAQ;texte;Quels résultats obtiennent les élèves ?;What results do students achieve?;maquette EN
+158;FAQ;texte;Chaque parcours est différent. Vous trouverez plus haut, dans la rubrique « Ils ont progressé », des cas d'élèves accompagnés : leur point de départ, leur travail et leur note au bac.;"Every journey is different. In the ""They made progress"" section above you'll find real cases: their starting point, the work done and their final Bac mark.";maquette EN
+159;FAQ;texte;Comment démarrer ?;How do we get started?;maquette EN
+160;FAQ;texte;Réservez un appel découverte gratuit de 30 minutes dans mon agenda en ligne. Nous faisons le point sur le niveau, les objectifs et le calendrier, puis je vous propose la formule adaptée. Sans engagement.;Book a free 30-minute consultation in my online calendar. We review level, goals and timeline, then I recommend the right option. No obligation.;maquette EN
+161;FAQ;texte;Et si l'accompagnement ne convient pas ?;What if it isn't working for us?;maquette EN
+162;FAQ;texte;À la fin des 12 semaines de l'Atelier, si vous estimez que votre enfant n'a pas progressé, je lui offre un mois d'accompagnement supplémentaire. Conditions : avoir suivi au moins une séance par semaine, réalisé l'intégralité des exercices et copies demandés, et effectué au moins 50 % du parcours.;At the end of the 12-week Atelier, if you feel your child has not progressed, I give them an extra month of coaching free. Conditions: attending at least one session a week, completing all exercises and papers set, and completing at least 50% of the programme.;maquette EN
+163;Pied de page;texte;Bruno Bertin · Préparation au bac de français, en visio, en France et à l'étranger.;Bruno Bertin · French Bac preparation, online, for families in France and abroad.;maquette EN
+164;Pied de page;texte;Instagram;Instagram;maquette EN
+165;Pied de page;texte;TikTok;TikTok;maquette EN
+166;Pied de page;texte;LinkedIn;LinkedIn;maquette EN
+167;Pied de page;texte;Navigation;Navigation;maquette EN
+168;Pied de page;texte;Derniers articles;Latest articles;maquette EN
+169;Pied de page;texte;[Titre d'article n°1];[Article title #1];maquette EN
+170;Pied de page;texte;[Titre d'article n°2];[Article title #2];maquette EN
+171;Pied de page;texte;[Titre d'article n°3];[Article title #3];maquette EN
+172;Pied de page;texte;Tous les articles →;All articles →;maquette EN
+173;Pied de page;texte;contact@coachtonbac.fr;contact@coachtonbac.fr;maquette EN
+174;Pied de page;texte;Cours en visio, en France et à l'étranger;Online lessons, worldwide;maquette EN
+175;Pied de page;texte;© 2026 Bruno Bertin · Coach Ton Bac;© 2026 Bruno Bertin · Coach Ton Bac;maquette EN
+176;Pied de page;texte;Mentions légales;Legal notice;maquette EN
+177;Pied de page;texte;CGV;Terms of sale;maquette EN
+178;Pied de page;texte;Politique de confidentialité;Privacy policy;maquette EN
+179;Formulaire (étapes 1 et 2);bloc;<b>Ancien examinateur</b> et membre de jury au bac de français.;<b>Former examiner</b> and jury member for the French Bac.;maquette EN
+180;Formulaire (étapes 1 et 2);bloc;<b>20 ans d'enseignement</b> du français, et chaque copie corrigée par moi.;<b>20 years teaching French</b>, and every paper marked by me personally.;maquette EN
+181;Formulaire (étapes 1 et 2);bloc;<b>100 % en visio</b>, en France et à l'étranger.;<b>100% online</b>, for families in France and abroad.;maquette EN
+182;Formulaire (étapes 1 et 2);bloc;<b>Je vous rappelle moi-même</b> pour un premier échange gratuit, sans engagement.;<b>I call you back myself</b> for a free, no-obligation first conversation.;maquette EN
+183;Formulaire (étapes 1 et 2);texte;Une question ? Appelez-moi;A question? Call me;maquette EN
+184;Formulaire (étapes 1 et 2);attribut aria-label;Étape précédente;Previous step;maquette EN
+185;Formulaire (étapes 1 et 2);bloc;"Étape <b id=""fd-n"">1</b> sur 3 <span>· <span id=""fd-etape-nom"">Niveau</span></span>";"Step <b id=""fd-n"">1</b> of 3 <span>· <span id=""fd-etape-nom"">Level</span></span>";maquette EN
+186;Formulaire (étapes 1 et 2);attribut aria-label;Fermer;Close;maquette EN
+187;Formulaire (étapes 1 et 2);texte;Quel est le niveau de l'élève ?;What is the student's level?;maquette EN
+188;Formulaire (étapes 1 et 2);texte;Seconde;Seconde (Year 11);maquette EN
+189;Formulaire (étapes 1 et 2);texte;Prendre de l'avance sur la méthode;Getting ahead on method;maquette EN
+190;Formulaire (étapes 1 et 2);texte;Première;Première (Year 12);maquette EN
+191;Formulaire (étapes 1 et 2);texte;Bac de français : écrit et oral;French Bac: written and oral;maquette EN
+192;Formulaire (étapes 1 et 2);texte;Autre situation;Other situation;maquette EN
+193;Formulaire (étapes 1 et 2);texte;Candidat libre, redoublement, autre…;Independent candidate, repeating a year, other…;maquette EN
+194;Formulaire (étapes 1 et 2);texte;Suivant;Next;maquette EN
+195;Formulaire (étapes 1 et 2);texte;En quelques secondes, je cerne votre besoin;In a few seconds, I'll understand what you need;maquette EN
+196;Formulaire (étapes 1 et 2);texte;Vous êtes;You are;maquette EN
+197;Formulaire (étapes 1 et 2);texte;Parent;A parent;maquette EN
+198;Formulaire (étapes 1 et 2);texte;Élève;A student;maquette EN
+199;Formulaire (étapes 1 et 2);bloc;Que faut-il travailler ?<small>Plusieurs choix possibles</small>;What needs work?<small>Select all that apply</small>;maquette EN
+200;Formulaire (étapes 1 et 2);attribut aria-label;Que faut-il travailler ?;What needs work?;maquette EN
+201;Formulaire (étapes 1 et 2);texte;L'écrit (commentaire, dissertation);Written paper (commentary, essay);maquette EN
+202;Formulaire (étapes 1 et 2);texte;L'oral (explication, entretien);Oral (close reading, interview);maquette EN
+203;Formulaire (étapes 1 et 2);texte;Je ne sais pas encore;Not sure yet;maquette EN
+204;Formulaire (étapes 1 et 2);texte;Quand souhaitez-vous commencer ?;When would you like to start?;maquette EN
+205;Formulaire (étapes 1 et 2);texte;Dès que possible;As soon as possible;maquette EN
+206;Formulaire (étapes 1 et 2);texte;Sous 2 à 3 semaines;Within 2–3 weeks;maquette EN
+207;Formulaire (étapes 1 et 2);texte;Plus tard dans l'année;Later this year;maquette EN
+208;Formulaire (étapes 1 et 2);texte;Où auraient lieu les cours ?;Where would lessons take place?;maquette EN
+209;Formulaire (étapes 1 et 2);texte;À domicile;At home;maquette EN
+210;Formulaire (étapes 1 et 2);texte;Hybride;Hybrid;maquette EN
+211;Formulaire (étapes 1 et 2);texte;En visio;Online;maquette EN
+212;Formulaire (étapes 1 et 2);texte;Quel accompagnement vous intéresse ?;Which option interests you?;maquette EN
+213;Formulaire (étapes 1 et 2);texte;L'Atelier (12 semaines);The Atelier (12 weeks);maquette EN
+214;Formulaire (étapes 1 et 2);texte;Cours ponctuels;One-off lessons;maquette EN
+215;Formulaire (étapes 1 et 2);texte;Je veux être conseillé;I'd like advice;maquette EN
+216;Formulaire (étapes 1 et 2);texte;Continuer;Continue;maquette EN
+217;Formulaire (étapes 1 et 2);texte;Plutôt un stage pendant les vacances ? 289 € · 549 € les 2 →;Prefer a holiday intensive? €289 · €549 for both →;maquette EN
+218;Formulaire (étapes 1 et 2);bloc;<b>Crédit d'impôt de 50 %</b> possible avec cette formule, selon conditions : 35 € au lieu de 70 € de l'heure.;<b>50% French tax credit</b> possible with this option, subject to conditions: €35 instead of €70 an hour.;maquette EN
+219;Formulaire (étapes 1 et 2);texte;Merci, votre demande est bien partie !;Thank you, your enquiry has been sent!;maquette EN
+220;Formulaire (étapes 1 et 2);texte;Je vous rappelle au créneau choisi pour faire le point ensemble. Vous préférez fixer l'heure vous-même ?;I will call you back at your chosen time (your local time) to talk things through. Prefer to pick a time yourself?;maquette EN
+221;Formulaire (étapes 1 et 2);texte;Choisir un créneau dans mon agenda;Choose a slot in my calendar;maquette EN
+222;Formulaire Fluent Forms (étape 3);texte;Votre prénom;First name;nouveau
+223;Formulaire Fluent Forms (étape 3);texte;Votre nom;Last name;nouveau
+224;Formulaire Fluent Forms (étape 3);texte;Votre e-mail;Email;nouveau
+225;Formulaire Fluent Forms (étape 3);texte;Votre numéro (avec l'indicatif hors de France);Your phone number (with country code if outside France);nouveau
+226;Formulaire Fluent Forms (étape 3);texte;Quand préférez-vous être rappelé(e) ? (heure locale);When would you prefer a call back? (your local time);nouveau
+227;Formulaire Fluent Forms (étape 3);texte;Midi;Lunchtime;nouveau
+228;Formulaire Fluent Forms (étape 3);texte;Fin d'après-midi;Late afternoon;nouveau
+229;Formulaire Fluent Forms (étape 3);texte;Soir;Evening;nouveau
+230;Formulaire Fluent Forms (étape 3);texte;Week-end;Weekend;nouveau
+231;Formulaire Fluent Forms (étape 3);texte;J'accepte que mes coordonnées soient utilisées pour me recontacter au sujet de ma demande.;I agree that my details may be used to contact me about my enquiry.;nouveau
+232;Formulaire Fluent Forms (étape 3);texte;Être rappelé(e);Request a call back;nouveau
+233;Formulaire Fluent Forms (étape 3);texte;Demande de rappel;Call-back request;nouveau
+234;Crédit d'impôt (plus tard);texte;Crédit d'impôt;Tax credit;maquette EN
+235;Crédit d'impôt (plus tard);bloc;"Des cours qui peuvent vous coûter <span class=""accent"">moitié moins</span>.";"Lessons that can cost you <span class=""accent"">half as much</span>.";maquette EN
+236;Crédit d'impôt (plus tard);texte;Avec la formule hybride, les séances à domicile et en visio forment un seul accompagnement. Selon votre situation, il ouvre droit au crédit d'impôt de 50 % pour services à la personne.;With the hybrid option, home lessons and video sessions form a single programme. Depending on your situation, it qualifies for France's 50% tax credit for home services.;maquette EN
+237;Crédit d'impôt (plus tard);texte;À domicile;At home;maquette EN
+238;Crédit d'impôt (plus tard);texte;Les séances en présentiel, chez vous;Face-to-face sessions in your home;maquette EN
+239;Crédit d'impôt (plus tard);texte;Hybride : domicile + visio;Hybrid: home + video;maquette EN
+240;Crédit d'impôt (plus tard);texte;La souplesse de la visio, avec le crédit d'impôt;The flexibility of video, with the tax credit;maquette EN
+241;Crédit d'impôt (plus tard);texte;100 % en visio;100% online;maquette EN
+242;Crédit d'impôt (plus tard);texte;Partout en France et à l'étranger, sans crédit d'impôt;In France and abroad, no tax credit;maquette EN
+243;Crédit d'impôt (plus tard);texte;Formule hybride · crédit d'impôt;Hybrid option · French tax credit;maquette EN
+244;Crédit d'impôt (plus tard);texte;70 €/h;€70/h;maquette EN
+245;Crédit d'impôt (plus tard);texte;/ heure après crédit d'impôt*;/ hour after tax credit*;maquette EN
+246;Crédit d'impôt (plus tard);texte;Vous payez 70 € l'heure, l'État vous en rembourse la moitié. Avec l'avance immédiate, la réduction peut même s'appliquer dès le paiement.;You pay €70 an hour and the French state refunds half. With the immediate advance scheme, the reduction can even apply at the time of payment.;maquette EN
+247;Crédit d'impôt (plus tard);texte;Vérifier mon éligibilité;Check my eligibility;maquette EN
+248;Crédit d'impôt (plus tard);texte;* Selon conditions : foyer fiscal en France (imposable ou non), cours à domicile ou formule hybride incluant des séances à domicile. Les cours uniquement en visio n'y ouvrent pas droit.;* Subject to conditions: households resident for tax in France (taxable or not), home lessons or a hybrid option that includes home sessions. Online-only lessons do not qualify.;maquette EN
+249;Titre et description SEO (TranslatePress Pro uniquement);titre de la page;Coach Ton Bac · Bruno Bertin · Préparation au bac de français;Coach Ton Bac · Bruno Bertin · French Baccalaureate (Bac de français) coaching;maquette EN
+250;Titre et description SEO (TranslatePress Pro uniquement);méta-description;Cours particuliers en visio et stages pendant les vacances pour le bac de français, avec Bruno Bertin, ancien examinateur au bac.;Online one-to-one coaching and holiday intensives for the French Baccalaureate French exam, with Bruno Bertin, former official Bac examiner.;maquette EN
