@@ -47,6 +47,6 @@ Note le **numéro du formulaire** (shortcode `[fluentform id="…"]`).
 - [ ] Réglages > Lecture : page d'accueil = « Accueil ».
 
 ## 6. Plus tard
-- **Crédit d'impôt** : seulement une fois la déclaration SAP validée sur NOVA. Colle le fichier 2 dans le widget HTML, juste avant la ligne `<!-- CRÉDIT D'IMPÔT : bloc retiré…`. La question de la FAQ et le message de l'étape 3 apparaissent alors d'eux-mêmes.
+- **Crédit d'impôt** : seulement si tu proposes des cours à domicile (les cours 100 % visio n'y ouvrent pas droit) et une fois la déclaration SAP validée sur NOVA. Colle le fichier 2 dans le widget HTML, juste avant la ligne `<!-- CRÉDIT D'IMPÔT : bloc retiré…`. La question « Où auraient lieu les cours ? », la question de la FAQ et le message de l'étape 3 apparaissent alors d'eux-mêmes (le champ caché `lieu` reste vide d'ici là).
 - **Version anglaise** : TranslatePress > Traduire le site, page par page. Les textes anglais sont dans la maquette v3 (`index-en.html`).
 - **Polices** : elles sont chargées depuis Google Fonts. Pour le RGPD, mieux vaut les héberger sur ton serveur (à faire ensemble).
