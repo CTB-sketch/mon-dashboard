@@ -1,6 +1,6 @@
 # Monter la page d'accueil v3 dans WordPress (Elementor gratuit + Fluent Forms)
 
-Environ 1 heure. Fichiers : `1-page-accueil.html` (toute la page), `2-credit-impot-a-activer.html` (à garder pour plus tard).
+Environ 1 heure. Fichiers : `1-page-accueil.html` (toute la page), `2-credit-impot-a-activer.html` (à garder pour plus tard), `3-traduction-en.html` + `.csv` (version anglaise), `images/`.
 
 ## 1. Images (5 min)
 Médias > Ajouter, **ce mois-ci (décembre 2026)**, avec ces noms exacts :
@@ -48,5 +48,5 @@ Note le **numéro du formulaire** (shortcode `[fluentform id="…"]`).
 
 ## 6. Plus tard
 - **Crédit d'impôt** : seulement si tu proposes des cours à domicile (les cours 100 % visio n'y ouvrent pas droit) et une fois la déclaration SAP validée sur NOVA. Colle le fichier 2 dans le widget HTML, juste avant la ligne `<!-- CRÉDIT D'IMPÔT : bloc retiré…`. La question « Où auraient lieu les cours ? », la question de la FAQ et le message de l'étape 3 apparaissent alors d'eux-mêmes (le champ caché `lieu` reste vide d'ici là).
-- **Version anglaise** : TranslatePress > Traduire le site, page par page. Les textes anglais sont dans la maquette v3 (`index-en.html`).
+- **Version anglaise** (environ 1 h 30) : ouvre `3-traduction-en.html` dans ton navigateur (mode d'emploi en haut) et, en parallèle, l'éditeur TranslatePress de la page d'accueil en English. Pour chaque ligne : Copier l'anglais > coller dans TranslatePress > Enregistrer > cocher « Fait ». Les lignes « bloc » se collent telles quelles, balises comprises (la classe `translation-block` est déjà en place dans le fichier 1). Les messages écrits par le script (étapes, erreurs) passent seuls en anglais. Même liste en tableur : `3-traduction-en.csv`. Pense à traduire aussi les libellés du formulaire Fluent Forms (section dédiée de l'outil). Les images sont dans `images/`.
 - **Polices** : elles sont chargées depuis Google Fonts. Pour le RGPD, mieux vaut les héberger sur ton serveur (à faire ensemble).
